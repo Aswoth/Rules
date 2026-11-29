@@ -827,3 +827,18 @@ muse自行维护规则
 | [Tencent](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Tencent/Tencent_All.list) | 0.07 MB |
 | [GlobalMedia](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/GlobalMedia/GlobalMedia_All.list) | 0.06 MB |
 | [Alibaba](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Alibaba/Alibaba_All.list) | 0.04 MB |
+
+## 暂未收录的大文件（其他格式，8 个）
+
+以下为其他格式里单个文件超过推送上限（约 4.4 MB）的文件，暂未镜像。名称为蓝字链接，点开即是上游原库地址（已归档，不会再变），长按可复制：
+
+| 规则 | 格式 | 大小 |
+| --- | --- | ---: |
+| [AdvertisingTest](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AdvertisingTest/AdvertisingTest.list) | QuantumultX | 14.12 MB |
+| [Advertising](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Advertising/Advertising.list) | QuantumultX | 11.94 MB |
+| [AdvertisingTest](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AdvertisingTest/AdvertisingTest.list) | Clash | 9.91 MB |
+| [Advertising](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Advertising/Advertising.list) | Clash | 9.16 MB |
+| [AdvertisingTest](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/AdGuard/AdvertisingTest/AdvertisingTest.txt) | AdGuard | 6.66 MB |
+| [Advertising](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/AdGuard/Advertising/Advertising.txt) | AdGuard | 6.20 MB |
+| [AdGuardSDNSFilter](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AdGuardSDNSFilter/AdGuardSDNSFilter.list) | QuantumultX | 5.20 MB |
+| [ChinaMaxNoMedia](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/ChinaMaxNoMedia/ChinaMaxNoMedia.list) | QuantumultX | 4.76 MB |
