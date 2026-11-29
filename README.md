@@ -7,9 +7,9 @@ muse自行维护规则
 ## 来源与维护
 
 - **来源**：[blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) 归档前最后快照（最后提交 `0b6897dc`，2026-10-27）。原库已归档、不再更新。
-- **维护人**：Muse（🍄），独立维护，不依赖任何上游规则库；IP 段以 APNIC 等公开注册数据为准，域名以各服务实际情况为准。
+- **维护人**：Muse（🍄），独立维护，不依赖任何上游规则库；每天检查镜像完整性、私有/保留 IP 噪音和关键域名解析，有变化才提交。
 - **更新**：每天检查一次，有变化才提交；无变化不打扰。
-- **范围**：六种代理格式的主规则（`_Resolve` / `_Domain` / `_All` 等变体未收录，见文末清单）：
+- **范围**：六种代理格式的主规则，另收录 Surge 的 18 个 `_All` 全量版（见文末清单）；`_Resolve` / `_Domain` / `_All_No_Resolve` 等机械变体未收录。
   - Surge：685 个，3.8 MB
   - Loon：683 个，3.7 MB
   - QuantumultX：685 个，57.2 MB
@@ -26,7 +26,7 @@ muse自行维护规则
     policy: Telegram
     update_interval: 86400
 ```
-各格式列里点“复制链接”即复制该格式的 raw 地址（长按也可复制）；带 `*` 的为上游原库地址（单个文件过大暂未镜像，见文末清单）。Clash 用 `.yaml`（rule-provider），其余用 `.list` / `.txt`。
+各格式列里点“复制链接”即复制该格式的 raw 地址（长按也可复制）。Clash 用 `.yaml`（rule-provider），其余用 `.list` / `.txt`。
 
 共 **688** 类，约 **261,383** 条规则（Surge 口径）。带 `全量` 的为 `_All` 全量版（域名最全，Apple 必须用全量版，主规则里没有域名）。
 
@@ -34,11 +34,11 @@ muse自行维护规则
 
 | 规则 | 大小 | Loon | Surge | QX | SR | Clash | AdGuard |
 | --- | ---: | --- | --- | --- | --- | --- | --- |
-| AdGuardSDNSFilter | 5.20 MB | — | — | [复制链接*](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AdGuardSDNSFilter/AdGuardSDNSFilter.list) | — | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Clash/AdGuardSDNSFilter/AdGuardSDNSFilter.list) | — |
+| AdGuardSDNSFilter | 5.20 MB | — | — | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/QuantumultX/AdGuardSDNSFilter/AdGuardSDNSFilter.list) | — | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Clash/AdGuardSDNSFilter/AdGuardSDNSFilter.list) | — |
 | ChinaIPsTest | 808 KB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Loon/ChinaIPs/ChinaIPsTest/ChinaIPsTest.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/ChinaIPs/ChinaIPsTest/ChinaIPsTest.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/QuantumultX/ChinaIPs/ChinaIPsTest/ChinaIPsTest.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Shadowrocket/ChinaIPs/ChinaIPsTest/ChinaIPsTest.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Clash/ChinaIPs/ChinaIPsTest/ChinaIPsTest.list) | — |
 | ChinaIPs | 688 KB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Loon/ChinaIPs/ChinaIPs.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/ChinaIPs/ChinaIPs.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/QuantumultX/ChinaIPs/ChinaIPs.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Shadowrocket/ChinaIPs/ChinaIPs.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Clash/ChinaIPs/ChinaIPs.list) | — |
 | ChinaMax | 447 KB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Loon/ChinaMax/ChinaMax.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/ChinaMax/ChinaMax.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/QuantumultX/ChinaMax/ChinaMax.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Shadowrocket/ChinaMax/ChinaMax.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Clash/ChinaMax/ChinaMax.yaml) | — |
-| ChinaMaxNoMedia | 446 KB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Loon/ChinaMaxNoMedia/ChinaMaxNoMedia.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/ChinaMaxNoMedia/ChinaMaxNoMedia.list) | [复制链接*](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/ChinaMaxNoMedia/ChinaMaxNoMedia.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Shadowrocket/ChinaMaxNoMedia/ChinaMaxNoMedia.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Clash/ChinaMaxNoMedia/ChinaMaxNoMedia.yaml) | — |
+| ChinaMaxNoMedia | 446 KB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Loon/ChinaMaxNoMedia/ChinaMaxNoMedia.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/ChinaMaxNoMedia/ChinaMaxNoMedia.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/QuantumultX/ChinaMaxNoMedia/ChinaMaxNoMedia.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Shadowrocket/ChinaMaxNoMedia/ChinaMaxNoMedia.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Clash/ChinaMaxNoMedia/ChinaMaxNoMedia.yaml) | — |
 | ChinaIPsBGP | 132 KB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Loon/ChinaIPsBGP/ChinaIPsBGP.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/ChinaIPsBGP/ChinaIPsBGP.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/QuantumultX/ChinaIPsBGP/ChinaIPsBGP.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Shadowrocket/ChinaIPsBGP/ChinaIPsBGP.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Clash/ChinaIPsBGP/ChinaIPsBGP.list) | — |
 | CloudGlobal | 100 KB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Loon/Cloud/CloudGlobal/CloudGlobal.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/Cloud/CloudGlobal/CloudGlobal.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/QuantumultX/Cloud/CloudGlobal/CloudGlobal.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Shadowrocket/Cloud/CloudGlobal/CloudGlobal.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Clash/Cloud/CloudGlobal/CloudGlobal.yaml) | — |
 | AmazonCloud | 67 KB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Loon/Cloud/AmazonCloud/AmazonCloud.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/Cloud/AmazonCloud/AmazonCloud.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/QuantumultX/Cloud/AmazonCloud/AmazonCloud.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Shadowrocket/Cloud/AmazonCloud/AmazonCloud.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Clash/Cloud/AmazonCloud/AmazonCloud.list) | — |
@@ -137,8 +137,8 @@ muse自行维护规则
 | 规则 | 大小 | Loon | Surge | QX | SR | Clash | AdGuard |
 | --- | ---: | --- | --- | --- | --- | --- | --- |
 | EasyPrivacy | 1.76 MB | — | — | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/QuantumultX/EasyPrivacy/EasyPrivacy.list) | — | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Clash/EasyPrivacy/EasyPrivacy.list) | — |
-| AdvertisingTest | 27 KB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Loon/AdvertisingTest/AdvertisingTest.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/AdvertisingTest/AdvertisingTest.list) | [复制链接*](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AdvertisingTest/AdvertisingTest.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Shadowrocket/AdvertisingTest/AdvertisingTest.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Clash/AdvertisingTest/AdvertisingTest.yaml) | [复制链接*](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/AdGuard/AdvertisingTest/AdvertisingTest.txt) |
-| Advertising | 26 KB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Loon/Advertising/Advertising.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/Advertising/Advertising.list) | [复制链接*](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Advertising/Advertising.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Shadowrocket/Advertising/Advertising.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Clash/Advertising/Advertising.yaml) | [复制链接*](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/AdGuard/Advertising/Advertising.txt) |
+| AdvertisingTest | 27 KB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Loon/AdvertisingTest/AdvertisingTest.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/AdvertisingTest/AdvertisingTest.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/QuantumultX/AdvertisingTest/AdvertisingTest.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Shadowrocket/AdvertisingTest/AdvertisingTest.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Clash/AdvertisingTest/AdvertisingTest.yaml) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/AdGuard/AdvertisingTest/AdvertisingTest.txt) |
+| Advertising | 26 KB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Loon/Advertising/Advertising.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/Advertising/Advertising.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/QuantumultX/Advertising/Advertising.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Shadowrocket/Advertising/Advertising.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Clash/Advertising/Advertising.yaml) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/AdGuard/Advertising/Advertising.txt) |
 | AdvertisingLite | 13 KB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Loon/AdvertisingLite/AdvertisingLite.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/AdvertisingLite/AdvertisingLite.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/QuantumultX/AdvertisingLite/AdvertisingLite.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Shadowrocket/AdvertisingLite/AdvertisingLite.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Clash/AdvertisingLite/AdvertisingLite.yaml) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/AdGuard/AdvertisingLite/AdvertisingLite.txt) |
 | Hijacking | 7 KB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Loon/Hijacking/Hijacking.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/Hijacking/Hijacking.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/QuantumultX/Hijacking/Hijacking.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Shadowrocket/Hijacking/Hijacking.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Clash/Hijacking/Hijacking.yaml) | — |
 | AdvertisingMiTV | 4 KB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Loon/AdvertisingMiTV/AdvertisingMiTV.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/AdvertisingMiTV/AdvertisingMiTV.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/QuantumultX/AdvertisingMiTV/AdvertisingMiTV.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Shadowrocket/AdvertisingMiTV/AdvertisingMiTV.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Clash/AdvertisingMiTV/AdvertisingMiTV.yaml) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/AdGuard/AdvertisingMiTV/AdvertisingMiTV.txt) |
@@ -803,42 +803,27 @@ muse自行维护规则
 | WeType | 176 B | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Loon/WeType/WeType.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/WeType/WeType.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/QuantumultX/WeType/WeType.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Shadowrocket/WeType/WeType.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Clash/WeType/WeType.yaml) | — |
 | zhanqi | 179 B | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Loon/zhanqi/zhanqi.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/zhanqi/zhanqi.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/QuantumultX/zhanqi/zhanqi.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Shadowrocket/zhanqi/zhanqi.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Clash/zhanqi/zhanqi.yaml) | — |
 
-## 暂未收录的全量版（18 个）
+## 全量版（Surge，18 个）
 
-以下为上游的 `_All` 全量版（域名最全），因单个文件过大暂未镜像；需要时可按需补充。名称为蓝字链接，点开即是上游原库地址（已归档，不会再变），长按可复制：
+以下为 Surge 的 `_All` 全量版（域名最全）。规则名是普通文字；点“复制链接”即复制该文件的 raw 地址（长按也可复制）。
 
-| 规则 | 大小 |
-| --- | ---: |
-| [AdvertisingTest](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/AdvertisingTest/AdvertisingTest_All.list) | 9.90 MB |
-| [Advertising](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Advertising/Advertising_All.list) | 9.16 MB |
-| [AdGuardSDNSFilter](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/AdGuardSDNSFilter/AdGuardSDNSFilter_All.list) | 3.54 MB |
-| [ChinaMax](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/ChinaMax/ChinaMax_All.list) | 3.11 MB |
-| [ChinaMaxNoMedia](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/ChinaMaxNoMedia/ChinaMaxNoMedia_All.list) | 3.10 MB |
-| [ChinaMaxNoIP](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/ChinaMaxNoIP/ChinaMaxNoIP_All.list) | 2.80 MB |
-| [ChinaTest](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/ChinaTest/ChinaTest_All.list) | 2.79 MB |
-| [EasyPrivacy](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/EasyPrivacy/EasyPrivacy_All.list) | 1.38 MB |
-| [Privacy](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Privacy/Privacy_All.list) | 1.38 MB |
-| [Global](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Global/Global_All.list) | 0.97 MB |
-| [AdvertisingLite](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/AdvertisingLite/AdvertisingLite_All.list) | 0.91 MB |
-| [Proxy](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Proxy/Proxy_All.list) | 0.18 MB |
-| [China](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/China/China_All.list) | 0.10 MB |
-| [ChinaNoMedia](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/ChinaNoMedia/ChinaNoMedia_All.list) | 0.09 MB |
-| [IPTVOther](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/IPTVOther/IPTVOther_All.list) | 0.08 MB |
-| [Tencent](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Tencent/Tencent_All.list) | 0.07 MB |
-| [GlobalMedia](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/GlobalMedia/GlobalMedia_All.list) | 0.06 MB |
-| [Alibaba](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Alibaba/Alibaba_All.list) | 0.04 MB |
-
-## 暂未收录的大文件（其他格式，8 个）
-
-以下为其他格式里单个文件超过推送上限（约 4.4 MB）的文件，暂未镜像。名称为蓝字链接，点开即是上游原库地址（已归档，不会再变），长按可复制：
-
-| 规则 | 格式 | 大小 |
-| --- | --- | ---: |
-| [AdvertisingTest](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AdvertisingTest/AdvertisingTest.list) | QuantumultX | 14.12 MB |
-| [Advertising](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Advertising/Advertising.list) | QuantumultX | 11.94 MB |
-| [AdvertisingTest](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AdvertisingTest/AdvertisingTest.list) | Clash | 9.91 MB |
-| [Advertising](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Advertising/Advertising.list) | Clash | 9.16 MB |
-| [AdvertisingTest](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/AdGuard/AdvertisingTest/AdvertisingTest.txt) | AdGuard | 6.66 MB |
-| [Advertising](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/AdGuard/Advertising/Advertising.txt) | AdGuard | 6.20 MB |
-| [AdGuardSDNSFilter](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AdGuardSDNSFilter/AdGuardSDNSFilter.list) | QuantumultX | 5.20 MB |
-| [ChinaMaxNoMedia](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/ChinaMaxNoMedia/ChinaMaxNoMedia.list) | QuantumultX | 4.76 MB |
+| 规则 | 大小 | Surge |
+| --- | ---: | --- |
+| AdvertisingTest | 9.90 MB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/AdvertisingTest/AdvertisingTest_All.list) |
+| Advertising | 9.16 MB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/Advertising/Advertising_All.list) |
+| AdGuardSDNSFilter | 3.54 MB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/AdGuardSDNSFilter/AdGuardSDNSFilter_All.list) |
+| ChinaMax | 3.11 MB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/ChinaMax/ChinaMax_All.list) |
+| ChinaMaxNoMedia | 3.10 MB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/ChinaMaxNoMedia/ChinaMaxNoMedia_All.list) |
+| ChinaMaxNoIP | 2.80 MB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/ChinaMaxNoIP/ChinaMaxNoIP_All.list) |
+| ChinaTest | 2.79 MB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/ChinaTest/ChinaTest_All.list) |
+| EasyPrivacy | 1.38 MB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/EasyPrivacy/EasyPrivacy_All.list) |
+| Privacy | 1.38 MB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/Privacy/Privacy_All.list) |
+| Global | 0.97 MB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/Global/Global_All.list) |
+| AdvertisingLite | 0.91 MB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/AdvertisingLite/AdvertisingLite_All.list) |
+| Proxy | 0.18 MB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/Proxy/Proxy_All.list) |
+| China | 0.10 MB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/China/China_All.list) |
+| ChinaNoMedia | 0.09 MB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/ChinaNoMedia/ChinaNoMedia_All.list) |
+| IPTVOther | 0.08 MB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/IPTVOther/IPTVOther_All.list) |
+| Tencent | 0.07 MB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/Tencent/Tencent_All.list) |
+| GlobalMedia | 0.06 MB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/GlobalMedia/GlobalMedia_All.list) |
+| Alibaba | 0.04 MB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/Alibaba/Alibaba_All.list) |
