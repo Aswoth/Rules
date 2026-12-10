@@ -1,13 +1,13 @@
 # NAME: OpenAI
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:20:00
+# UPDATED: 2026-12-10 12:58:00
 # HOST: 7
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 24
+# HOST-SUFFIX: 27
 # IP-ASN: 1
 # IP-CIDR: 2
-# TOTAL: 35
+# TOTAL: 38
 HOST,browser-intake-datadoghq.com,OpenAI
 HOST,chat.openai.com.cdn.cloudflare.net,OpenAI
 HOST,openai-api.arkoselabs.com,OpenAI
@@ -16,6 +16,7 @@ HOST,openaicomproductionae4b.blob.core.windows.net,OpenAI
 HOST,production-openaicom-storage.azureedge.net,OpenAI
 HOST,static.cloudflareinsights.com,OpenAI
 HOST-SUFFIX,ai.com,OpenAI
+HOST-SUFFIX,ai.meta.com,OpenAI
 HOST-SUFFIX,algolia.net,OpenAI
 HOST-SUFFIX,api.statsig.com,OpenAI
 HOST-SUFFIX,auth0.com,OpenAI
@@ -29,6 +30,8 @@ HOST-SUFFIX,identrust.com,OpenAI
 HOST-SUFFIX,intercom.io,OpenAI
 HOST-SUFFIX,intercomcdn.com,OpenAI
 HOST-SUFFIX,launchdarkly.com,OpenAI
+HOST-SUFFIX,meta.ai,OpenAI
+HOST-SUFFIX,muse.ai,OpenAI
 HOST-SUFFIX,oaistatic.com,OpenAI
 HOST-SUFFIX,oaiusercontent.com,OpenAI
 HOST-SUFFIX,observeit.net,OpenAI
