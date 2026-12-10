@@ -1,16 +1,18 @@
 # NAME: OpenAI
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-12-10 12:58:00
-# HOST: 7
+# UPDATED: 2026-12-10 13:41:25
+# HOST: 9
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 27
+# HOST-SUFFIX: 36
 # IP-ASN: 1
 # IP-CIDR: 2
-# TOTAL: 38
+# TOTAL: 49
 HOST,browser-intake-datadoghq.com,OpenAI
 HOST,chat.openai.com.cdn.cloudflare.net,OpenAI
 HOST,openai-api.arkoselabs.com,OpenAI
+HOST,openai.qualtrics.com,OpenAI
+HOST,openaiassets.blob.core.windows.net,OpenAI
 HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,OpenAI
 HOST,openaicomproductionae4b.blob.core.windows.net,OpenAI
 HOST,production-openaicom-storage.azureedge.net,OpenAI
@@ -20,9 +22,12 @@ HOST-SUFFIX,ai.meta.com,OpenAI
 HOST-SUFFIX,algolia.net,OpenAI
 HOST-SUFFIX,api.statsig.com,OpenAI
 HOST-SUFFIX,auth0.com,OpenAI
+HOST-SUFFIX,chat.com,OpenAI
 HOST-SUFFIX,chatgpt.com,OpenAI
 HOST-SUFFIX,chatgpt.livekit.cloud,OpenAI
+HOST-SUFFIX,chatgpt.site,OpenAI
 HOST-SUFFIX,client-api.arkoselabs.com,OpenAI
+HOST-SUFFIX,crixet.com,OpenAI
 HOST-SUFFIX,events.statsigapi.net,OpenAI
 HOST-SUFFIX,featuregates.org,OpenAI
 HOST-SUFFIX,host.livekit.cloud,OpenAI
@@ -33,13 +38,19 @@ HOST-SUFFIX,launchdarkly.com,OpenAI
 HOST-SUFFIX,meta.ai,OpenAI
 HOST-SUFFIX,muse.ai,OpenAI
 HOST-SUFFIX,oaistatic.com,OpenAI
+HOST-SUFFIX,oaistatsig.com,OpenAI
 HOST-SUFFIX,oaiusercontent.com,OpenAI
 HOST-SUFFIX,observeit.net,OpenAI
 HOST-SUFFIX,openai.com,OpenAI
+HOST-SUFFIX,openai.com.cdn.cloudflare.net,OpenAI
+HOST-SUFFIX,openai.org,OpenAI
 HOST-SUFFIX,openaiapi-site.azureedge.net,OpenAI
 HOST-SUFFIX,openaicom.imgix.net,OpenAI
+HOST-SUFFIX,openaimerge.com,OpenAI
+HOST-SUFFIX,searchgpt.com,OpenAI
 HOST-SUFFIX,segment.io,OpenAI
 HOST-SUFFIX,sentry.io,OpenAI
+HOST-SUFFIX,sora.com,OpenAI
 HOST-SUFFIX,stripe.com,OpenAI
 HOST-SUFFIX,turn.livekit.cloud,OpenAI
 HOST-KEYWORD,openai,OpenAI

@@ -1,10 +1,11 @@
 # NAME: HiNet
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:51
+# UPDATED: 2026-12-10 13:41:25
 # IP-CIDR: 64
 # IP-CIDR6: 1
-# TOTAL: 65
+# DOMAIN-SUFFIX: 6
+# TOTAL: 71
 IP-CIDR,1.160.0.0/12,no-resolve
 IP-CIDR,1.34.0.0/15,no-resolve
 IP-CIDR,103.21.60.0/22,no-resolve
@@ -70,3 +71,9 @@ IP-CIDR,60.248.0.0/14,no-resolve
 IP-CIDR,61.216.0.0/13,no-resolve
 IP-CIDR,61.224.0.0/13,no-resolve
 IP-CIDR6,2001:b000::/21,no-resolve
+DOMAIN-SUFFIX,cht.com.tw
+DOMAIN-SUFFIX,chtf.org.tw
+DOMAIN-SUFFIX,emome.net
+DOMAIN-SUFFIX,gtlsca.nat.gov.tw
+DOMAIN-SUFFIX,hinet.net
+DOMAIN-SUFFIX,xuite.net

@@ -1,9 +1,10 @@
 # NAME: Garena
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:15:09
+# UPDATED: 2026-12-10 13:41:25
 # HOST-SUFFIX: 15
-# TOTAL: 15
+# HOST: 1
+# TOTAL: 16
 HOST-SUFFIX,avatargarenanow-a.akamaihd.net,Garena
 HOST-SUFFIX,cdngarenanow-a.akamaihd.net,Garena
 HOST-SUFFIX,dlmobilegarena-a.akamaihd.net,Garena
@@ -19,3 +20,4 @@ HOST-SUFFIX,garena.tw,Garena
 HOST-SUFFIX,garena.vn,Garena
 HOST-SUFFIX,garenanow.com,Garena
 HOST-SUFFIX,seagroup.com,Garena
+HOST,dlgarenanow-a.akamaihd.net,Garena

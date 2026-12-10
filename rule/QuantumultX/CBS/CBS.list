@@ -1,10 +1,11 @@
 # NAME: CBS
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:57
+# UPDATED: 2026-12-10 13:41:25
 # HOST-SUFFIX: 34
 # USER-AGENT: 1
-# TOTAL: 35
+# HOST: 1
+# TOTAL: 36
 HOST-SUFFIX,amlg.io,CBS
 HOST-SUFFIX,cbs.com,CBS
 HOST-SUFFIX,cbsaavideo.com,CBS
@@ -40,3 +41,4 @@ HOST-SUFFIX,viacom.com,CBS
 HOST-SUFFIX,viacomcbs.com,CBS
 HOST-SUFFIX,viacomcbspressexpress.com,CBS
 USER-AGENT,PPlus*,CBS
+HOST,link.theplatform.com,CBS

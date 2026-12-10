@@ -1,13 +1,13 @@
 # NAME: Spotify
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:55
+# UPDATED: 2026-12-10 13:41:25
 # HOST: 6
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 20
+# HOST-SUFFIX: 23
 # IP-CIDR: 2
 # USER-AGENT: 1
-# TOTAL: 30
+# TOTAL: 33
 HOST,audio4-ak-spotify-com.akamaized.net,Spotify
 HOST,cdn-spotify-experiments.conductrics.com,Spotify
 HOST,heads-ak-spotify-com.akamaized.net,Spotify
@@ -17,6 +17,7 @@ HOST,spotify.map.fastlylb.net,Spotify
 HOST-SUFFIX,audio-ak-spotify-com.akamaized.net,Spotify
 HOST-SUFFIX,byspotify.com,Spotify
 HOST-SUFFIX,heads4-ak-spotify-com.akamaized.net,Spotify
+HOST-SUFFIX,lifeatspotify.com,Spotify
 HOST-SUFFIX,pscdn.co,Spotify
 HOST-SUFFIX,scdn.co,Spotify
 HOST-SUFFIX,spoti.fi,Spotify
@@ -25,11 +26,13 @@ HOST-SUFFIX,spotify-everywhere.com,Spotify
 HOST-SUFFIX,spotify.app.link,Spotify
 HOST-SUFFIX,spotify.com,Spotify
 HOST-SUFFIX,spotify.design,Spotify
+HOST-SUFFIX,spotify.link,Spotify
 HOST-SUFFIX,spotifycdn.com,Spotify
 HOST-SUFFIX,spotifycdn.net,Spotify
 HOST-SUFFIX,spotifycharts.com,Spotify
 HOST-SUFFIX,spotifycodes.com,Spotify
 HOST-SUFFIX,spotifyforbrands.com,Spotify
+HOST-SUFFIX,spotifyforvendors.com,Spotify
 HOST-SUFFIX,spotifyjobs.com,Spotify
 HOST-SUFFIX,spotifynewsroom.jp,Spotify
 HOST-SUFFIX,spotilocal.com,Spotify

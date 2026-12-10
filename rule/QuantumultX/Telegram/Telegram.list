@@ -1,19 +1,20 @@
 # NAME: Telegram
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-09-10 02:08:26
+# UPDATED: 2026-12-10 13:41:25
 # HOST: 2
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 22
+# HOST-SUFFIX: 25
 # IP-ASN: 5
 # IP-CIDR: 6
 # IP6-CIDR: 4
-# TOTAL: 40
+# TOTAL: 43
 HOST,api.imem.app,Telegram
 HOST,api.swiftgram.app,Telegram
 HOST-SUFFIX,cdn-telegram.org,Telegram
 HOST-SUFFIX,comments.app,Telegram
 HOST-SUFFIX,contest.com,Telegram
+HOST-SUFFIX,fragment.com,Telegram
 HOST-SUFFIX,graph.org,Telegram
 HOST-SUFFIX,legra.ph,Telegram
 HOST-SUFFIX,mbrx.app,Telegram
@@ -31,6 +32,8 @@ HOST-SUFFIX,telegram.space,Telegram
 HOST-SUFFIX,telegramdownload.com,Telegram
 HOST-SUFFIX,telesco.pe,Telegram
 HOST-SUFFIX,tg.dev,Telegram
+HOST-SUFFIX,ton.org,Telegram
+HOST-SUFFIX,toncenter.com,Telegram
 HOST-SUFFIX,tx.me,Telegram
 HOST-SUFFIX,usercontent.dev,Telegram
 HOST-KEYWORD,nicegram,Telegram

@@ -1,12 +1,12 @@
 # NAME: Facebook
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:55
+# UPDATED: 2026-12-10 13:41:25
+# DOMAIN-SUFFIX: 548
 # DOMAIN-KEYWORD: 2
-# DOMAIN-SUFFIX: 544
-# IP-ASN: 1
 # IP-CIDR: 23
-# TOTAL: 570
+# IP-ASN: 1
+# TOTAL: 574
 payload:
   - DOMAIN-SUFFIX,aboutfacebook.com
   - DOMAIN-SUFFIX,accessfacebookfromschool.com
@@ -302,7 +302,9 @@ payload:
   - DOMAIN-SUFFIX,faycbok.com
   - DOMAIN-SUFFIX,fb.careers
   - DOMAIN-SUFFIX,fb.com
+  - DOMAIN-SUFFIX,fb.gg
   - DOMAIN-SUFFIX,fb.me
+  - DOMAIN-SUFFIX,fb.watch
   - DOMAIN-SUFFIX,fbacebook.com
   - DOMAIN-SUFFIX,fbaddins.com
   - DOMAIN-SUFFIX,fbbmarket.com
@@ -331,6 +333,7 @@ payload:
   - DOMAIN-SUFFIX,fbthirdpartypixel.net
   - DOMAIN-SUFFIX,fbthirdpartypixel.org
   - DOMAIN-SUFFIX,fburl.com
+  - DOMAIN-SUFFIX,fbwat.ch
   - DOMAIN-SUFFIX,fbworkmail.com
   - DOMAIN-SUFFIX,fcacebook.com
   - DOMAIN-SUFFIX,fcaebook.com
@@ -521,6 +524,7 @@ payload:
   - DOMAIN-SUFFIX,sportstream.com
   - DOMAIN-SUFFIX,supportfacebook.com
   - DOMAIN-SUFFIX,terragraph.com
+  - DOMAIN-SUFFIX,tfbnw.net
   - DOMAIN-SUFFIX,thefacebook.com
   - DOMAIN-SUFFIX,thefacebook.net
   - DOMAIN-SUFFIX,thefind.com

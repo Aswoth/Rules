@@ -1,0 +1,136 @@
+# NAME: AI
+# AUTHOR: blackmatrix7 + SukkaW
+# REPO: https://github.com/blackmatrix7/ios_rule_script + https://github.com/SukkaW/Surge
+# UPDATED: 2026-12-10 13:45:19
+# IP-CIDR: 2
+# HOST: 34
+# HOST-KEYWORD: 5
+# HOST-SUFFIX: 81
+# TOTAL: 122
+#        + SukkaW non_ip/ai.conf (61 rules, 2026-11-30 build; OpenAI/Claude/Gemini/Perplexity/Cursor/Zed/Groq/xAI etc.)
+#        Source files: List/non_ip/ai.conf (ruleset.skk.moe, AGPL-3.0) + Aswoth/Rules main files
+#       (antigravity-unleash.goog, cloud.zed.dev). Rest of upstream ai already in our library.
+#       NOT merged here; needs a separate decision (ephemeral /32s). Ours OpenAI has only 2 IP-CIDR + 1 ASN.
+#       identical to draft-AI-merged.list (not stale). Canary test domain + 1 URL-REGEX line excluded.
+HOST,ai.google.dev,AI
+HOST,aicode.googleapis.com,AI
+HOST,aida.googleapis.com,AI
+HOST,aisandbox-pa.googleapis.com,AI
+HOST,alkalicore-pa.clients6.google.com,AI
+HOST,alkalimakersuite-pa.clients6.google.com,AI
+HOST,antigravity-unleash.goog,AI
+HOST,antigravity.google,AI
+HOST,api.github.com,AI
+HOST,api.jetbrains.ai,AI
+HOST,bridge.claudeusercontent.com,AI
+HOST,browser-intake-datadoghq.com,AI
+HOST,cdn.usefathom.com,AI
+HOST,chat.openai.com.cdn.cloudflare.net,AI
+HOST,claude.site,AI
+HOST,cloud.zed.dev,AI
+HOST,daily-cloudcode-pa.googleapis.com,AI
+HOST,daily-cloudcode-pa.sandbox.googleapis.com,AI
+HOST,gateway.ai.cloudflare.com,AI
+HOST,http-intake.logs.us5.datadoghq.com,AI
+HOST,jules.google.com,AI
+HOST,makersuite.google.com,AI
+HOST,openai-api.arkoselabs.com,AI
+HOST,openai.qualtrics.com,AI
+HOST,openaiassets.blob.core.windows.net,AI
+HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,AI
+HOST,openaicomproductionae4b.blob.core.windows.net,AI
+HOST,openrouter.ai,AI
+HOST,production-openaicom-storage.azureedge.net,AI
+HOST,robinfrontend-pa.googleapis.com,AI
+HOST,servd-anthropic-website.b-cdn.net,AI
+HOST,server.codeium.com,AI
+HOST,server.self-serve.windsurf.com,AI
+HOST,static.cloudflareinsights.com,AI
+HOST-SUFFIX,ai.com,AI
+HOST-SUFFIX,ai.meta.com,AI
+HOST-SUFFIX,aistudio.google.com,AI
+HOST-SUFFIX,algolia.net,AI
+HOST-SUFFIX,ant.dev,AI
+HOST-SUFFIX,anthropic.com,AI
+HOST-SUFFIX,anthropic.team,AI
+HOST-SUFFIX,antspace.dev,AI
+HOST-SUFFIX,api.statsig.com,AI
+HOST-SUFFIX,apis.google.com,AI
+HOST-SUFFIX,auth0.com,AI
+HOST-SUFFIX,bard.google.com,AI
+HOST-SUFFIX,chat.com,AI
+HOST-SUFFIX,chatbotclaude.com,AI
+HOST-SUFFIX,chatgpt.com,AI
+HOST-SUFFIX,chatgpt.livekit.cloud,AI
+HOST-SUFFIX,chatgpt.site,AI
+HOST-SUFFIX,clau.de,AI
+HOST-SUFFIX,claude.ai,AI
+HOST-SUFFIX,claude.app,AI
+HOST-SUFFIX,claude.com,AI
+HOST-SUFFIX,claude.dev,AI
+HOST-SUFFIX,claude.new,AI
+HOST-SUFFIX,claude.site,AI
+HOST-SUFFIX,claudeacademy.com,AI
+HOST-SUFFIX,claudemcpclient.com,AI
+HOST-SUFFIX,claudemcpcontent.com,AI
+HOST-SUFFIX,claudepages.dev,AI
+HOST-SUFFIX,claudestudio.com,AI
+HOST-SUFFIX,claudeusercontent.com,AI
+HOST-SUFFIX,client-api.arkoselabs.com,AI
+HOST-SUFFIX,clipdrop.co,AI
+HOST-SUFFIX,cloudcode-pa.googleapis.com,AI
+HOST-SUFFIX,crixet.com,AI
+HOST-SUFFIX,cursor.sh,AI
+HOST-SUFFIX,deepmind.com,AI
+HOST-SUFFIX,deepmind.google,AI
+HOST-SUFFIX,dify.ai,AI
+HOST-SUFFIX,events.statsigapi.net,AI
+HOST-SUFFIX,featuregates.org,AI
+HOST-SUFFIX,g.ai,AI
+HOST-SUFFIX,geller-pa.googleapis.com,AI
+HOST-SUFFIX,gemini.google,AI
+HOST-SUFFIX,gemini.google.com,AI
+HOST-SUFFIX,generativeai.google,AI
+HOST-SUFFIX,generativelanguage.googleapis.com,AI
+HOST-SUFFIX,grok.com,AI
+HOST-SUFFIX,groq.com,AI
+HOST-SUFFIX,host.livekit.cloud,AI
+HOST-SUFFIX,identrust.com,AI
+HOST-SUFFIX,intercom.io,AI
+HOST-SUFFIX,intercomcdn.com,AI
+HOST-SUFFIX,jasper.ai,AI
+HOST-SUFFIX,launchdarkly.com,AI
+HOST-SUFFIX,makersuite.google.com,AI
+HOST-SUFFIX,meta.ai,AI
+HOST-SUFFIX,muse.ai,AI
+HOST-SUFFIX,notebooklm.google,AI
+HOST-SUFFIX,notebooklm.google.com,AI
+HOST-SUFFIX,oaistatic.com,AI
+HOST-SUFFIX,oaistatsig.com,AI
+HOST-SUFFIX,oaiusercontent.com,AI
+HOST-SUFFIX,observeit.net,AI
+HOST-SUFFIX,openai.com,AI
+HOST-SUFFIX,openai.com.cdn.cloudflare.net,AI
+HOST-SUFFIX,openai.org,AI
+HOST-SUFFIX,openaiapi-site.azureedge.net,AI
+HOST-SUFFIX,openaicom.imgix.net,AI
+HOST-SUFFIX,openaimerge.com,AI
+HOST-SUFFIX,openart.ai,AI
+HOST-SUFFIX,opencode.ai,AI
+HOST-SUFFIX,perplexity.ai,AI
+HOST-SUFFIX,poe.com,AI
+HOST-SUFFIX,proactivebackend-pa.googleapis.com,AI
+HOST-SUFFIX,searchgpt.com,AI
+HOST-SUFFIX,segment.io,AI
+HOST-SUFFIX,sentry.io,AI
+HOST-SUFFIX,sora.com,AI
+HOST-SUFFIX,stripe.com,AI
+HOST-SUFFIX,turn.livekit.cloud,AI
+HOST-SUFFIX,x.ai,AI
+HOST-KEYWORD,alkalimakersuite-pa.clients6.google.com,AI
+HOST-KEYWORD,colab,AI
+HOST-KEYWORD,developerprofiles,AI
+HOST-KEYWORD,generativelanguage,AI
+HOST-KEYWORD,openai,AI
+IP-CIDR,24.199.123.28/32,AI
+IP-CIDR,64.23.132.171/32,AI

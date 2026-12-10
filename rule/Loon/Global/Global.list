@@ -1,29 +1,21 @@
 # NAME: Global
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-10-28 05:42:04
-# DOMAIN: 129
+# UPDATED: 2026-12-10 13:44:17
 # DOMAIN-KEYWORD: 36
-# DOMAIN-SUFFIX: 34993
+# DOMAIN-SUFFIX: 79
 # IP-CIDR: 115
 # IP-CIDR6: 4
 # USER-AGENT: 46
-# TOTAL: 35323
-DOMAIN-KEYWORD,amazon
-DOMAIN-KEYWORD,avoddashs
-DOMAIN-KEYWORD,bbcfmt
-DOMAIN-KEYWORD,jav
-DOMAIN-KEYWORD,musical.ly
-DOMAIN-KEYWORD,pinterest
-DOMAIN-KEYWORD,tiktok
-DOMAIN-KEYWORD,twimg
-DOMAIN-KEYWORD,voddazn
-DOMAIN-KEYWORD,wikileaks
+# TOTAL: 280
 DOMAIN-KEYWORD,1drv
 DOMAIN-KEYWORD,1e100
 DOMAIN-KEYWORD,abema
+DOMAIN-KEYWORD,amazon
 DOMAIN-KEYWORD,appledaily
+DOMAIN-KEYWORD,avoddashs
 DOMAIN-KEYWORD,avtb
+DOMAIN-KEYWORD,bbcfmt
 DOMAIN-KEYWORD,beetalk
 DOMAIN-KEYWORD,blogspot
 DOMAIN-KEYWORD,dlercloud
@@ -33,17 +25,24 @@ DOMAIN-KEYWORD,fbcdn
 DOMAIN-KEYWORD,gmail
 DOMAIN-KEYWORD,google
 DOMAIN-KEYWORD,instagram
+DOMAIN-KEYWORD,jav
+DOMAIN-KEYWORD,musical.ly
 DOMAIN-KEYWORD,onedrive
 DOMAIN-KEYWORD,paypal
+DOMAIN-KEYWORD,pinterest
 DOMAIN-KEYWORD,porn
 DOMAIN-KEYWORD,sci-hub
 DOMAIN-KEYWORD,skydrive
 DOMAIN-KEYWORD,spotify
 DOMAIN-KEYWORD,telegram
+DOMAIN-KEYWORD,tiktok
 DOMAIN-KEYWORD,ttvnw
+DOMAIN-KEYWORD,twimg
 DOMAIN-KEYWORD,twitter
 DOMAIN-KEYWORD,uk-live
+DOMAIN-KEYWORD,voddazn
 DOMAIN-KEYWORD,whatsapp
+DOMAIN-KEYWORD,wikileaks
 DOMAIN-KEYWORD,youtube
 USER-AGENT,AbemaTV*
 USER-AGENT,All4*
@@ -53,6 +52,7 @@ USER-AGENT,BBCiPlayer*
 USER-AGENT,DAZN*
 USER-AGENT,Deezer*
 USER-AGENT,Disney+*
+USER-AGENT,Duolingo*
 USER-AGENT,FOX%20NOW*
 USER-AGENT,HBO%20GO%20PROD%20HKG*
 USER-AGENT,HBO%20NOW*
@@ -64,9 +64,12 @@ USER-AGENT,KKTV*
 USER-AGENT,LINE%20TV*
 USER-AGENT,My5*
 USER-AGENT,Niconico*
+USER-AGENT,OneDrive*
 USER-AGENT,PBS*
 USER-AGENT,Pandora*
+USER-AGENT,PayPal*
 USER-AGENT,Prime%20Video*
+USER-AGENT,Roam*
 USER-AGENT,SoundCloud*
 USER-AGENT,Spotify*
 USER-AGENT,TIDAL*
@@ -76,21 +79,17 @@ USER-AGENT,TwDramas
 USER-AGENT,Viu*
 USER-AGENT,ViuTV*
 USER-AGENT,WeMusic*
+USER-AGENT,WhatsApp*
 USER-AGENT,YouTube*
 USER-AGENT,YouTubeMusic*
+USER-AGENT,battleroyale*
+USER-AGENT,com.apple.trustd*
 USER-AGENT,com.google.ios.youtube*
 USER-AGENT,com.google.ios.youtubemusic*
 USER-AGENT,com.kktv.ios.kktv*
 USER-AGENT,encoreTVB*
-USER-AGENT,mytv*
-USER-AGENT,Duolingo*
-USER-AGENT,OneDrive*
-USER-AGENT,PayPal*
-USER-AGENT,Roam*
-USER-AGENT,WhatsApp*
-USER-AGENT,battleroyale*
-USER-AGENT,com.apple.trustd*
 USER-AGENT,hearthstone*
+USER-AGENT,mytv*
 IP-CIDR,1.201.0.0/24,no-resolve
 IP-CIDR,101.32.118.0/23,no-resolve
 IP-CIDR,101.32.96.0/20,no-resolve
@@ -210,3 +209,82 @@ IP-CIDR6,2001:67c:4e8::/48,no-resolve
 IP-CIDR6,2001:b28:f23c::/47,no-resolve
 IP-CIDR6,2001:b28:f23f::/48,no-resolve
 IP-CIDR6,2a0a:f280::/32,no-resolve
+DOMAIN-SUFFIX,51papaya.com
+DOMAIN-SUFFIX,af.edu
+DOMAIN-SUFFIX,aicu.cc
+DOMAIN-SUFFIX,api.together.xyz
+DOMAIN-SUFFIX,authorizeddns.net
+DOMAIN-SUFFIX,authorizeddns.org
+DOMAIN-SUFFIX,authorizeddns.us
+DOMAIN-SUFFIX,bsky.chat
+DOMAIN-SUFFIX,cmoney.tw
+DOMAIN-SUFFIX,danmakus.com
+DOMAIN-SUFFIX,dappcdn.com
+DOMAIN-SUFFIX,ddns.info
+DOMAIN-SUFFIX,ddns.me.uk
+DOMAIN-SUFFIX,ddns.mobi
+DOMAIN-SUFFIX,ddns.net
+DOMAIN-SUFFIX,ddns.us
+DOMAIN-SUFFIX,freeddns.com
+DOMAIN-SUFFIX,gamma.app
+DOMAIN-SUFFIX,githubmemory.com
+DOMAIN-SUFFIX,gooddns.info
+DOMAIN-SUFFIX,google.com.ao
+DOMAIN-SUFFIX,google.com.bw
+DOMAIN-SUFFIX,google.com.ck
+DOMAIN-SUFFIX,google.com.cr
+DOMAIN-SUFFIX,google.com.id
+DOMAIN-SUFFIX,google.com.il
+DOMAIN-SUFFIX,google.com.in
+DOMAIN-SUFFIX,google.com.it
+DOMAIN-SUFFIX,google.com.jp
+DOMAIN-SUFFIX,google.com.ke
+DOMAIN-SUFFIX,google.com.kr
+DOMAIN-SUFFIX,google.com.ls
+DOMAIN-SUFFIX,google.com.ma
+DOMAIN-SUFFIX,google.com.mz
+DOMAIN-SUFFIX,google.com.nz
+DOMAIN-SUFFIX,google.com.th
+DOMAIN-SUFFIX,google.com.tz
+DOMAIN-SUFFIX,google.com.ug
+DOMAIN-SUFFIX,google.com.uz
+DOMAIN-SUFFIX,google.com.ve
+DOMAIN-SUFFIX,google.com.vi
+DOMAIN-SUFFIX,google.com.za
+DOMAIN-SUFFIX,google.com.zm
+DOMAIN-SUFFIX,google.com.zw
+DOMAIN-SUFFIX,greenbean.media
+DOMAIN-SUFFIX,hkcitycreation.com
+DOMAIN-SUFFIX,hkcourtnews.com
+DOMAIN-SUFFIX,hkfeature.com
+DOMAIN-SUFFIX,hysteria.network
+DOMAIN-SUFFIX,jspm.io
+DOMAIN-SUFFIX,lifesitenews.com
+DOMAIN-SUFFIX,master-insight.com
+DOMAIN-SUFFIX,moneynet.com.tw
+DOMAIN-SUFFIX,moomoobull.com
+DOMAIN-SUFFIX,my-formosa.com.tw
+DOMAIN-SUFFIX,myddns.com
+DOMAIN-SUFFIX,nxtrace.org
+DOMAIN-SUFFIX,openstreetmap.fr
+DOMAIN-SUFFIX,pulsehknews.com
+DOMAIN-SUFFIX,qgcmz.com
+DOMAIN-SUFFIX,redteago.com
+DOMAIN-SUFFIX,shanghainationalparty.com
+DOMAIN-SUFFIX,shuaiapi.com
+DOMAIN-SUFFIX,soulogic.com
+DOMAIN-SUFFIX,spacedesk.net
+DOMAIN-SUFFIX,steamladder.com
+DOMAIN-SUFFIX,taiwantoday.tw
+DOMAIN-SUFFIX,thecollectivehk.com
+DOMAIN-SUFFIX,theonlinecitizen.com
+DOMAIN-SUFFIX,thestar.com
+DOMAIN-SUFFIX,thewitnesshk.com
+DOMAIN-SUFFIX,ubddns.org
+DOMAIN-SUFFIX,unblock.cn.com
+DOMAIN-SUFFIX,unun.dev
+DOMAIN-SUFFIX,waifulabs.com
+DOMAIN-SUFFIX,wiki.cnitter.com
+DOMAIN-SUFFIX,womany.net
+DOMAIN-SUFFIX,xn--tiq30f9x7a5ym3tz.com
+DOMAIN-SUFFIX,youversionapi.com

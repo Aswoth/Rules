@@ -1,9 +1,10 @@
 # NAME: Nvidia
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:46
-# DOMAIN-SUFFIX: 62
-# TOTAL: 62
+# UPDATED: 2026-12-10 13:41:25
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 65
+# TOTAL: 66
 payload:
   - DOMAIN-SUFFIX,geforce.cn
   - DOMAIN-SUFFIX,geforce.co.kr
@@ -18,6 +19,9 @@ payload:
   - DOMAIN-SUFFIX,gputechconf.eu
   - DOMAIN-SUFFIX,gputechconf.in
   - DOMAIN-SUFFIX,gputechconf.jp
+  - DOMAIN-SUFFIX,hf.co
+  - DOMAIN-SUFFIX,hf.space
+  - DOMAIN-SUFFIX,huggingface.co
   - DOMAIN-SUFFIX,nvda.d2.sc.omtrdc.net
   - DOMAIN-SUFFIX,nvidia.asia
   - DOMAIN-SUFFIX,nvidia.at
@@ -67,3 +71,4 @@ payload:
   - DOMAIN-SUFFIX,tegrazone.com
   - DOMAIN-SUFFIX,tegrazone.jp
   - DOMAIN-SUFFIX,tegrazone.kr
+  - DOMAIN,nvidia.custhelp.com
