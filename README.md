@@ -16,6 +16,7 @@ muse自行维护规则
   - Hackl0us/SS-Rule-Snippet（AGPL-3.0）：Netflix/TVB 关键词、LINE 域名与 IP、GlobalScholar 关键词。
   - ACL4SSR/ACL4SSR（CC-BY-SA-4.0）：Global 代理域名。
   - SukkaW/Surge（AGPL-3.0）：AI 分类、AppleCDN 分组设计。
+  - elianokk/Shunt_Rules（无 LICENSE 文件，按作者署名）：AI 分类补缺。
   - Surge：688 个，4.0 MB
   - Loon：686 个，4.0 MB
   - QuantumultX：688 个，57.5 MB
@@ -34,7 +35,7 @@ muse自行维护规则
 ```
 各格式列里点“复制链接”即复制该格式的 raw 地址（长按也可复制）。Clash 用 `.yaml`（rule-provider），其余用 `.list` / `.txt`。
 
-共 **691** 类，约 **269,974** 条规则（Surge 口径）。带 `全量` 的为 `_All` 全量版（域名最全，Apple 必须用全量版，主规则里没有域名）。
+共 **691** 类，约 **270,121** 条规则（Surge 口径）。带 `全量` 的为 `_All` 全量版（域名最全，Apple 必须用全量版，主规则里没有域名）。
 
 ## 基础分流（62 类）
 
@@ -130,7 +131,7 @@ muse自行维护规则
 
 | 规则 | 大小 | Loon | Surge | QX | SR | Clash | AdGuard |
 | --- | ---: | --- | --- | --- | --- | --- | --- |
-| AI | 4 KB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Loon/AI/AI.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/AI/AI.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/QuantumultX/AI/AI.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Shadowrocket/AI/AI.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Clash/AI/AI.yaml) | — |
+| AI | 9 KB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Loon/AI/AI.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/AI/AI.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/QuantumultX/AI/AI.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Shadowrocket/AI/AI.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Clash/AI/AI.yaml) | — |
 | Copilot | 2 KB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Loon/Copilot/Copilot.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/Copilot/Copilot.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/QuantumultX/Copilot/Copilot.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Shadowrocket/Copilot/Copilot.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Clash/Copilot/Copilot.yaml) | — |
 | OpenAI | 2 KB | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Loon/OpenAI/OpenAI.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/OpenAI/OpenAI.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/QuantumultX/OpenAI/OpenAI.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Shadowrocket/OpenAI/OpenAI.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Clash/OpenAI/OpenAI.yaml) | — |
 | Anthropic | 799 B | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Loon/Anthropic/Anthropic.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Surge/Anthropic/Anthropic.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/QuantumultX/Anthropic/Anthropic.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Shadowrocket/Anthropic/Anthropic.list) | [复制链接](https://raw.githubusercontent.com/Aswoth/Rules/main/rule/Clash/Anthropic/Anthropic.yaml) | — |
