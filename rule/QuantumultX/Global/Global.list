@@ -1,14 +1,14 @@
 # NAME: Global
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-12-10 13:44:17
+# UPDATED: 2026-12-18 11:09:02
 # HOST: 804
 # HOST-KEYWORD: 36
-# HOST-SUFFIX: 35063
+# HOST-SUFFIX: 35066
 # IP-CIDR: 115
 # IP6-CIDR: 4
 # USER-AGENT: 46
-# TOTAL: 36068
+# TOTAL: 36071
 HOST,1password.drift.click,Global
 HOST,3dns-1.adobe.com,Global
 HOST,3dns-2.adobe.com,Global
@@ -6568,6 +6568,7 @@ HOST-SUFFIX,buycheapbeatsbydreshop.com,Global
 HOST-SUFFIX,buycheapbeatsdreuk.com,Global
 HOST-SUFFIX,buydrdrebeatbox.com,Global
 HOST-SUFFIX,buyfast-paysmart.net,Global
+HOST-SUFFIX,buygpt.pro,Global
 HOST-SUFFIX,buyingfacebooklikes.com,Global
 HOST-SUFFIX,buyitnow.com,Global
 HOST-SUFFIX,buyitnow.net,Global
@@ -15432,6 +15433,7 @@ HOST-SUFFIX,hjb246.top,Global
 HOST-SUFFIX,hjb7e9.top,Global
 HOST-SUFFIX,hjclub.info,Global
 HOST-SUFFIX,hjd2048.com,Global
+HOST-SUFFIX,hjholdings.jp,Global
 HOST-SUFFIX,hk-pub.com,Global
 HOST-SUFFIX,hk.file.myqcloud.com,Global
 HOST-SUFFIX,hk.hao123img.com,Global
@@ -21202,6 +21204,7 @@ HOST-SUFFIX,mobilepornmovies.com,Global
 HOST-SUFFIX,mobileview.page,Global
 HOST-SUFFIX,mobilevrxxx.com,Global
 HOST-SUFFIX,mobileways.de,Global
+HOST-SUFFIX,mobilism.org,Global
 HOST-SUFFIX,mobilitymoodplace.ac.uk,Global
 HOST-SUFFIX,mobimon.com.tw,Global
 HOST-SUFFIX,mobmyanmar.com,Global

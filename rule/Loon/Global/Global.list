@@ -1,13 +1,13 @@
 # NAME: Global
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-12-10 13:44:17
+# UPDATED: 2026-12-18 11:09:02
 # DOMAIN-KEYWORD: 36
-# DOMAIN-SUFFIX: 79
+# DOMAIN-SUFFIX: 82
 # IP-CIDR: 115
 # IP-CIDR6: 4
 # USER-AGENT: 46
-# TOTAL: 280
+# TOTAL: 283
 DOMAIN-KEYWORD,1drv
 DOMAIN-KEYWORD,1e100
 DOMAIN-KEYWORD,abema
@@ -217,6 +217,7 @@ DOMAIN-SUFFIX,authorizeddns.net
 DOMAIN-SUFFIX,authorizeddns.org
 DOMAIN-SUFFIX,authorizeddns.us
 DOMAIN-SUFFIX,bsky.chat
+DOMAIN-SUFFIX,buygpt.pro
 DOMAIN-SUFFIX,cmoney.tw
 DOMAIN-SUFFIX,danmakus.com
 DOMAIN-SUFFIX,dappcdn.com
@@ -254,6 +255,7 @@ DOMAIN-SUFFIX,google.com.za
 DOMAIN-SUFFIX,google.com.zm
 DOMAIN-SUFFIX,google.com.zw
 DOMAIN-SUFFIX,greenbean.media
+DOMAIN-SUFFIX,hjholdings.jp
 DOMAIN-SUFFIX,hkcitycreation.com
 DOMAIN-SUFFIX,hkcourtnews.com
 DOMAIN-SUFFIX,hkfeature.com
@@ -261,6 +263,7 @@ DOMAIN-SUFFIX,hysteria.network
 DOMAIN-SUFFIX,jspm.io
 DOMAIN-SUFFIX,lifesitenews.com
 DOMAIN-SUFFIX,master-insight.com
+DOMAIN-SUFFIX,mobilism.org
 DOMAIN-SUFFIX,moneynet.com.tw
 DOMAIN-SUFFIX,moomoobull.com
 DOMAIN-SUFFIX,my-formosa.com.tw
