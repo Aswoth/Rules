@@ -1,13 +1,13 @@
 # NAME: OpenAI
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-12-10 13:44:49
+# UPDATED: 2026-12-27
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 36
+# DOMAIN-SUFFIX: 37
 # DOMAIN-KEYWORD: 1
 # IP-CIDR: 2
 # IP-ASN: 1
-# TOTAL: 49
+# TOTAL: 50
 payload:
   - DOMAIN,browser-intake-datadoghq.com
   - DOMAIN,chat.openai.com.cdn.cloudflare.net
@@ -30,6 +30,7 @@ payload:
   - DOMAIN-SUFFIX,client-api.arkoselabs.com
   - DOMAIN-SUFFIX,crixet.com
   - DOMAIN-SUFFIX,events.statsigapi.net
+  - DOMAIN-SUFFIX,facebook.com
   - DOMAIN-SUFFIX,featuregates.org
   - DOMAIN-SUFFIX,host.livekit.cloud
   - DOMAIN-SUFFIX,identrust.com
