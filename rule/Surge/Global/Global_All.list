@@ -2,14 +2,14 @@
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
 # UPDATED: 2026-12-27
-# DOMAIN: 129
+# DOMAIN: 135
 # DOMAIN-KEYWORD: 36
-# DOMAIN-SUFFIX: 35113
+# DOMAIN-SUFFIX: 35129
 # IP-CIDR: 115
 # IP-CIDR6: 4
 # PROCESS-NAME: 1
 # USER-AGENT: 46
-# TOTAL: 35444
+# TOTAL: 35466
 DOMAIN,1password.drift.click
 DOMAIN,adobeereg.com
 DOMAIN,agb9r0ad.qllfkl.com
@@ -30,15 +30,19 @@ DOMAIN,bbs.boingboing.net
 DOMAIN,beatselectronicsllc.tt.omtrdc.net
 DOMAIN,beck-online.beck.de
 DOMAIN,blizzard.nefficient.co.kr
+DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN,bybit.ada.support
 DOMAIN,cbsi.live.ott.irdeto.com
 DOMAIN,cbsplaylistserver.aws.syncbak.com
 DOMAIN,cbsservice.aws.syncbak.com
 DOMAIN,cdn-spotify-experiments.conductrics.com
+DOMAIN,cdn.growthbook.io
 DOMAIN,cdn.js7k.com
+DOMAIN,cdn.usefathom.com
 DOMAIN,cisco.evergage.com
 DOMAIN,cloud.oracle.com
 DOMAIN,clubhouse.pubnubapi.com
+DOMAIN,cocacola.co.jp
 DOMAIN,community.oneplus.com
 DOMAIN,configuration-lb.ls-apple.com.akadns.net
 DOMAIN,courier-push-apple.com.akadns.net
@@ -50,6 +54,7 @@ DOMAIN,deutschewelle.h-cdn.com
 DOMAIN,dl.begellhouse.com
 DOMAIN,ea.tt.omtrdc.net
 DOMAIN,elib.maruzen.co.jp
+DOMAIN,engagements.appsflyer.com
 DOMAIN,espn.hb.omtrdc.net
 DOMAIN,espndotcom.tt.omtrdc.net
 DOMAIN,faronics.kayako.com
@@ -60,6 +65,7 @@ DOMAIN,gog.qtlglb.com
 DOMAIN,hb4bbbbb.pmhcjk.com
 DOMAIN,holoxx.f5.si
 DOMAIN,hpstore.corpmerchandise.com
+DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,hub.slarker.me
 DOMAIN,i.jeded.com
 DOMAIN,imperial.insendi.com
@@ -2361,6 +2367,7 @@ DOMAIN-SUFFIX,api.mixpanel.com
 DOMAIN-SUFFIX,api.moomoobull.com
 DOMAIN-SUFFIX,api.nebula-emby.com
 DOMAIN-SUFFIX,api.news
+DOMAIN-SUFFIX,api.revenuecat.com
 DOMAIN-SUFFIX,api.shuaiapi.com
 DOMAIN-SUFFIX,api.together.xyz
 DOMAIN-SUFFIX,apiary.io
@@ -7900,6 +7907,7 @@ DOMAIN-SUFFIX,crucial.com
 DOMAIN-SUFFIX,crucible-cetl.ac.uk
 DOMAIN-SUFFIX,cruel-furies.com
 DOMAIN-SUFFIX,cruisse.ac.uk
+DOMAIN-SUFFIX,crunchbase.com
 DOMAIN-SUFFIX,crunchyroll.com
 DOMAIN-SUFFIX,crustwebsites.net
 DOMAIN-SUFFIX,cruxpool.com
@@ -9201,6 +9209,7 @@ DOMAIN-SUFFIX,docleradn.com
 DOMAIN-SUFFIX,doclercdn.com
 DOMAIN-SUFFIX,docs.cfw.lbyczf.com
 DOMAIN-SUFFIX,docs.com
+DOMAIN-SUFFIX,docs.lotu.sh
 DOMAIN-SUFFIX,docs.new
 DOMAIN-SUFFIX,docs.rs
 DOMAIN-SUFFIX,docs.rw
@@ -9749,6 +9758,7 @@ DOMAIN-SUFFIX,eamythic.net
 DOMAIN-SUFFIX,eandc-sirgar.ac.uk
 DOMAIN-SUFFIX,eanordic.com
 DOMAIN-SUFFIX,eaplay.com
+DOMAIN-SUFFIX,earendil.com
 DOMAIN-SUFFIX,earlham.ac.uk
 DOMAIN-SUFFIX,earlhaminstitute.ac.uk
 DOMAIN-SUFFIX,earlyenglishlaws.ac.uk
@@ -12886,6 +12896,7 @@ DOMAIN-SUFFIX,gerefoundation.org
 DOMAIN-SUFFIX,gerritcodereview.com
 DOMAIN-SUFFIX,gesoten.com
 DOMAIN-SUFFIX,gesource.ac.uk
+DOMAIN-SUFFIX,gestalt.stream
 DOMAIN-SUFFIX,get.app
 DOMAIN-SUFFIX,get.dappcdn.com
 DOMAIN-SUFFIX,get.dev
@@ -14132,6 +14143,7 @@ DOMAIN-SUFFIX,hardsextube.com
 DOMAIN-SUFFIX,hardx.com
 DOMAIN-SUFFIX,harica.gr
 DOMAIN-SUFFIX,haringey6.ac.uk
+DOMAIN-SUFFIX,hark.com
 DOMAIN-SUFFIX,harlaxton.ac.uk
 DOMAIN-SUFFIX,harlech.ac.uk
 DOMAIN-SUFFIX,harlow-college.ac.uk
@@ -14644,6 +14656,7 @@ DOMAIN-SUFFIX,hexdocs.pm
 DOMAIN-SUFFIX,hexieshe.com
 DOMAIN-SUFFIX,hexieshe.xyz
 DOMAIN-SUFFIX,hexxeh.net
+DOMAIN-SUFFIX,hey-momo.com
 DOMAIN-SUFFIX,hey.boo
 DOMAIN-SUFFIX,heydoga.com
 DOMAIN-SUFFIX,heydouga.com
@@ -16528,6 +16541,7 @@ DOMAIN-SUFFIX,intercom.com
 DOMAIN-SUFFIX,intercom.io
 DOMAIN-SUFFIX,intercomassets.com
 DOMAIN-SUFFIX,intercomcdn.com
+DOMAIN-SUFFIX,interface.feedback
 DOMAIN-SUFFIX,interforest.org
 DOMAIN-SUFFIX,international-house-london.ac.uk
 DOMAIN-SUFFIX,international-union-crystallography.ac.uk
@@ -18644,6 +18658,7 @@ DOMAIN-SUFFIX,livejasmin.com
 DOMAIN-SUFFIX,livejasminbabes.net
 DOMAIN-SUFFIX,livejournal.com
 DOMAIN-SUFFIX,livejournal.net
+DOMAIN-SUFFIX,livekit.cloud
 DOMAIN-SUFFIX,liveleak.com
 DOMAIN-SUFFIX,livemint.com
 DOMAIN-SUFFIX,livemodels.co
@@ -21068,6 +21083,7 @@ DOMAIN-SUFFIX,muslimvideo.com
 DOMAIN-SUFFIX,mut.ch
 DOMAIN-SUFFIX,muthead.com
 DOMAIN-SUFFIX,muther.ac.uk
+DOMAIN-SUFFIX,muthos.com
 DOMAIN-SUFFIX,muumuu-domain.com
 DOMAIN-SUFFIX,muvluv-girls-garden.com
 DOMAIN-SUFFIX,muycerdas.xxx
@@ -22830,6 +22846,7 @@ DOMAIN-SUFFIX,nyaa.si
 DOMAIN-SUFFIX,nyahentai.re
 DOMAIN-SUFFIX,nyansa.com
 DOMAIN-SUFFIX,nybooks.com
+DOMAIN-SUFFIX,nyctale.io
 DOMAIN-SUFFIX,nydus.ca
 DOMAIN-SUFFIX,nyinfor.com
 DOMAIN-SUFFIX,nylon-angel.com
@@ -24861,6 +24878,7 @@ DOMAIN-SUFFIX,posty.kr
 DOMAIN-SUFFIX,postyourgirls.ws
 DOMAIN-SUFFIX,potato.im
 DOMAIN-SUFFIX,potatso.com
+DOMAIN-SUFFIX,potentially.com
 DOMAIN-SUFFIX,potenza.jp
 DOMAIN-SUFFIX,potteries.ac.uk
 DOMAIN-SUFFIX,potterieseducationaltrust.ac.uk
@@ -25921,6 +25939,8 @@ DOMAIN-SUFFIX,renu.ac.uk
 DOMAIN-SUFFIX,renyurenquan.org
 DOMAIN-SUFFIX,renzhe.cloud
 DOMAIN-SUFFIX,repe21.com
+DOMAIN-SUFFIX,repl.co
+DOMAIN-SUFFIX,repl.it
 DOMAIN-SUFFIX,repo.new
 DOMAIN-SUFFIX,report-megafon.ru
 DOMAIN-SUFFIX,repositorynet.ac.uk
@@ -27611,6 +27631,7 @@ DOMAIN-SUFFIX,silicon-mobility.com
 DOMAIN-SUFFIX,siliconmobility.com
 DOMAIN-SUFFIX,silkbook.com
 DOMAIN-SUFFIX,silkengirl.com
+DOMAIN-SUFFIX,sillylittleguy.org
 DOMAIN-SUFFIX,silverchair-cdn.com
 DOMAIN-SUFFIX,silvergatebank.com
 DOMAIN-SUFFIX,silversluts.com
@@ -28656,6 +28677,7 @@ DOMAIN-SUFFIX,statically.io
 DOMAIN-SUFFIX,staticflickr.com
 DOMAIN-SUFFIX,staticmy.com
 DOMAIN-SUFFIX,statistics.ac.uk
+DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,statsmakemecry.com
 DOMAIN-SUFFIX,statstutor.ac.uk
 DOMAIN-SUFFIX,statueofdemocracy.org

@@ -1,10 +1,10 @@
 # NAME: Binance
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-12-10 13:41:25
+# UPDATED: 2026-12-27
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 47
-# TOTAL: 49
+# DOMAIN-SUFFIX: 49
+# TOTAL: 51
 payload:
   - DOMAIN-SUFFIX,appsflayer.com
   - DOMAIN-SUFFIX,binance.cc
@@ -40,6 +40,8 @@ payload:
   - DOMAIN-SUFFIX,bmwweb.solutions
   - DOMAIN-SUFFIX,bnappweb.black
   - DOMAIN-SUFFIX,bnappzh.co
+  - DOMAIN-SUFFIX,bnappzh.com
+  - DOMAIN-SUFFIX,bnappzh.mobi
   - DOMAIN-SUFFIX,bnbchain.org
   - DOMAIN-SUFFIX,bnbstatic.com
   - DOMAIN-SUFFIX,bnbzh.ac

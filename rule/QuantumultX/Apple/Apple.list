@@ -1,15 +1,15 @@
 # NAME: Apple
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-12-10 13:41:25
-# HOST: 274
+# UPDATED: 2026-12-27
+# HOST: 275
 # HOST-KEYWORD: 7
-# HOST-SUFFIX: 1555
+# HOST-SUFFIX: 1556
 # HOST-WILDCARD: 15
 # IP-CIDR: 10
 # IP6-CIDR: 3
 # USER-AGENT: 23
-# TOTAL: 1887
+# TOTAL: 1889
 HOST,a1.mzstatic.com,Apple
 HOST,a2.mzstatic.com,Apple
 HOST,a3.mzstatic.com,Apple
@@ -36,6 +36,7 @@ HOST,appldnld.apple.com,Apple
 HOST,appldnld.apple.com.edgesuite.net,Apple
 HOST,appldnld.g.aaplimg.com,Apple
 HOST,apple-events.akamaized.net,Apple
+HOST,apple-relay.cloudflare.com,Apple
 HOST,apple.com.akadns.net,Apple
 HOST,apple.comscoreresearch.com,Apple
 HOST,appleid.cdn-apple.com,Apple
@@ -380,6 +381,7 @@ HOST-SUFFIX,apple-online.com,Apple
 HOST-SUFFIX,apple-pay.com,Apple
 HOST-SUFFIX,apple-pay.rs,Apple
 HOST-SUFFIX,apple-pay.wang,Apple
+HOST-SUFFIX,apple-relay.fastly-edge.com,Apple
 HOST-SUFFIX,apple-store.cn,Apple
 HOST-SUFFIX,apple-store.net,Apple
 HOST-SUFFIX,apple-store.wang,Apple

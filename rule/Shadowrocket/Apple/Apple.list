@@ -1,13 +1,13 @@
 # NAME: Apple
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-12-10 13:41:25
-# DOMAIN: 2
+# UPDATED: 2026-12-27
+# DOMAIN: 3
 # DOMAIN-KEYWORD: 7
-# DOMAIN-SUFFIX: 5
+# DOMAIN-SUFFIX: 6
 # IP-CIDR: 13
 # USER-AGENT: 23
-# TOTAL: 50
+# TOTAL: 52
 DOMAIN-KEYWORD,apple-support.akadns.net
 DOMAIN-KEYWORD,apple.com.akadns.net
 DOMAIN-KEYWORD,apple.com.edgekey.net
@@ -52,9 +52,11 @@ IP-CIDR,2a01:b740::/32,no-resolve
 IP-CIDR,63.92.224.0/19,no-resolve
 IP-CIDR,65.199.22.0/23,no-resolve
 DOMAIN-SUFFIX,apple
+DOMAIN-SUFFIX,apple-relay.fastly-edge.com
 DOMAIN-SUFFIX,apple-studies.com
 DOMAIN-SUFFIX,apple.com.edgekey.net
 DOMAIN-SUFFIX,axm-usercontent-apple.com
 DOMAIN-SUFFIX,icloud.com.edgekey.net
+DOMAIN,apple-relay.cloudflare.com
 DOMAIN,notary-submissions-prod.s3-accelerate.amazonaws.com
 DOMAIN,notary-submissions-prod.s3.us-west-2.amazonaws.com

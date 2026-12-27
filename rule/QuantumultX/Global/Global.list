@@ -2,13 +2,13 @@
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
 # UPDATED: 2026-12-27
-# HOST: 804
+# HOST: 810
 # HOST-KEYWORD: 36
-# HOST-SUFFIX: 35104
+# HOST-SUFFIX: 35120
 # IP-CIDR: 115
 # IP6-CIDR: 4
 # USER-AGENT: 46
-# TOTAL: 36109
+# TOTAL: 36131
 HOST,1password.drift.click,Global
 HOST,3dns-1.adobe.com,Global
 HOST,3dns-2.adobe.com,Global
@@ -105,6 +105,7 @@ HOST,bnetproduct-a.akamaihd.net,Global
 HOST,bnetshopus.akamaized.net,Global
 HOST,books.apple.com,Global
 HOST,brightcove.imgix.net,Global
+HOST,browser-intake-us5-datadoghq.com,Global
 HOST,bybit-exchange.github.io,Global
 HOST,bybit.ada.support,Global
 HOST,c.ppy.sh,Global
@@ -112,7 +113,9 @@ HOST,cbsi.live.ott.irdeto.com,Global
 HOST,cbsplaylistserver.aws.syncbak.com,Global
 HOST,cbsservice.aws.syncbak.com,Global
 HOST,cdn-spotify-experiments.conductrics.com,Global
+HOST,cdn.growthbook.io,Global
 HOST,cdn.js7k.com,Global
+HOST,cdn.usefathom.com,Global
 HOST,cdngarenanow-a.akamaihd.net,Global
 HOST,chatscc-hamivideo2.cdn.hinet.net,Global
 HOST,chinapower.csis.org,Global
@@ -126,6 +129,7 @@ HOST,cloudaicompanion.googleapis.com,Global
 HOST,cloudcode-pa.googleapis.com,Global
 HOST,cloudsync-prod.s3.amazonaws.com,Global
 HOST,clubhouse.pubnubapi.com,Global
+HOST,cocacola.co.jp,Global
 HOST,community.oneplus.com,Global
 HOST,configuration-lb.ls-apple.com.akadns.net,Global
 HOST,copilot-proxy.githubusercontent.com,Global
@@ -238,6 +242,7 @@ HOST,edu.tinkoff.ru,Global
 HOST,education.tbank.ru,Global
 HOST,efe8f8a4-abd5-44c9-bf5c-cd217442c52f.t.ssp.hinet.net,Global
 HOST,elib.maruzen.co.jp,Global
+HOST,engagements.appsflyer.com,Global
 HOST,epc-de-agent-proxy.germanywestcentral.cloudapp.azure.com,Global
 HOST,ereg.adobe.com,Global
 HOST,ereg.wip.adobe.com,Global
@@ -304,6 +309,7 @@ HOST,holoxx.f5.si,Global
 HOST,homebrew.bintray.com,Global
 HOST,hpefonts.s3.amazonaws.com,Global
 HOST,hpstore.corpmerchandise.com,Global
+HOST,http-intake.logs.us5.datadoghq.com,Global
 HOST,hub.slarker.me,Global
 HOST,hulu.playback.edge.bamgrid.com,Global
 HOST,i.jeded.com,Global
@@ -3035,6 +3041,7 @@ HOST-SUFFIX,api.mixpanel.com,Global
 HOST-SUFFIX,api.moomoobull.com,Global
 HOST-SUFFIX,api.nebula-emby.com,Global
 HOST-SUFFIX,api.news,Global
+HOST-SUFFIX,api.revenuecat.com,Global
 HOST-SUFFIX,api.shuaiapi.com,Global
 HOST-SUFFIX,api.together.xyz,Global
 HOST-SUFFIX,apiary.io,Global
@@ -8574,6 +8581,7 @@ HOST-SUFFIX,crucial.com,Global
 HOST-SUFFIX,crucible-cetl.ac.uk,Global
 HOST-SUFFIX,cruel-furies.com,Global
 HOST-SUFFIX,cruisse.ac.uk,Global
+HOST-SUFFIX,crunchbase.com,Global
 HOST-SUFFIX,crunchyroll.com,Global
 HOST-SUFFIX,crustwebsites.net,Global
 HOST-SUFFIX,cruxpool.com,Global
@@ -9875,6 +9883,7 @@ HOST-SUFFIX,docleradn.com,Global
 HOST-SUFFIX,doclercdn.com,Global
 HOST-SUFFIX,docs.cfw.lbyczf.com,Global
 HOST-SUFFIX,docs.com,Global
+HOST-SUFFIX,docs.lotu.sh,Global
 HOST-SUFFIX,docs.new,Global
 HOST-SUFFIX,docs.rs,Global
 HOST-SUFFIX,docs.rw,Global
@@ -10423,6 +10432,7 @@ HOST-SUFFIX,eamythic.net,Global
 HOST-SUFFIX,eandc-sirgar.ac.uk,Global
 HOST-SUFFIX,eanordic.com,Global
 HOST-SUFFIX,eaplay.com,Global
+HOST-SUFFIX,earendil.com,Global
 HOST-SUFFIX,earlham.ac.uk,Global
 HOST-SUFFIX,earlhaminstitute.ac.uk,Global
 HOST-SUFFIX,earlyenglishlaws.ac.uk,Global
@@ -13558,6 +13568,7 @@ HOST-SUFFIX,gerefoundation.org,Global
 HOST-SUFFIX,gerritcodereview.com,Global
 HOST-SUFFIX,gesoten.com,Global
 HOST-SUFFIX,gesource.ac.uk,Global
+HOST-SUFFIX,gestalt.stream,Global
 HOST-SUFFIX,get.app,Global
 HOST-SUFFIX,get.dappcdn.com,Global
 HOST-SUFFIX,get.dev,Global
@@ -14805,6 +14816,7 @@ HOST-SUFFIX,hardsextube.com,Global
 HOST-SUFFIX,hardx.com,Global
 HOST-SUFFIX,harica.gr,Global
 HOST-SUFFIX,haringey6.ac.uk,Global
+HOST-SUFFIX,hark.com,Global
 HOST-SUFFIX,harlaxton.ac.uk,Global
 HOST-SUFFIX,harlech.ac.uk,Global
 HOST-SUFFIX,harlow-college.ac.uk,Global
@@ -15317,6 +15329,7 @@ HOST-SUFFIX,hexdocs.pm,Global
 HOST-SUFFIX,hexieshe.com,Global
 HOST-SUFFIX,hexieshe.xyz,Global
 HOST-SUFFIX,hexxeh.net,Global
+HOST-SUFFIX,hey-momo.com,Global
 HOST-SUFFIX,hey.boo,Global
 HOST-SUFFIX,heydoga.com,Global
 HOST-SUFFIX,heydouga.com,Global
@@ -17201,6 +17214,7 @@ HOST-SUFFIX,intercom.com,Global
 HOST-SUFFIX,intercom.io,Global
 HOST-SUFFIX,intercomassets.com,Global
 HOST-SUFFIX,intercomcdn.com,Global
+HOST-SUFFIX,interface.feedback,Global
 HOST-SUFFIX,interforest.org,Global
 HOST-SUFFIX,international-house-london.ac.uk,Global
 HOST-SUFFIX,international-union-crystallography.ac.uk,Global
@@ -19316,6 +19330,7 @@ HOST-SUFFIX,livejasmin.com,Global
 HOST-SUFFIX,livejasminbabes.net,Global
 HOST-SUFFIX,livejournal.com,Global
 HOST-SUFFIX,livejournal.net,Global
+HOST-SUFFIX,livekit.cloud,Global
 HOST-SUFFIX,liveleak.com,Global
 HOST-SUFFIX,livemint.com,Global
 HOST-SUFFIX,livemodels.co,Global
@@ -21738,6 +21753,7 @@ HOST-SUFFIX,muslimvideo.com,Global
 HOST-SUFFIX,mut.ch,Global
 HOST-SUFFIX,muthead.com,Global
 HOST-SUFFIX,muther.ac.uk,Global
+HOST-SUFFIX,muthos.com,Global
 HOST-SUFFIX,muumuu-domain.com,Global
 HOST-SUFFIX,muvluv-girls-garden.com,Global
 HOST-SUFFIX,muycerdas.xxx,Global
@@ -23500,6 +23516,7 @@ HOST-SUFFIX,nyaa.si,Global
 HOST-SUFFIX,nyahentai.re,Global
 HOST-SUFFIX,nyansa.com,Global
 HOST-SUFFIX,nybooks.com,Global
+HOST-SUFFIX,nyctale.io,Global
 HOST-SUFFIX,nydus.ca,Global
 HOST-SUFFIX,nyinfor.com,Global
 HOST-SUFFIX,nylon-angel.com,Global
@@ -25531,6 +25548,7 @@ HOST-SUFFIX,posty.kr,Global
 HOST-SUFFIX,postyourgirls.ws,Global
 HOST-SUFFIX,potato.im,Global
 HOST-SUFFIX,potatso.com,Global
+HOST-SUFFIX,potentially.com,Global
 HOST-SUFFIX,potenza.jp,Global
 HOST-SUFFIX,potteries.ac.uk,Global
 HOST-SUFFIX,potterieseducationaltrust.ac.uk,Global
@@ -26591,6 +26609,8 @@ HOST-SUFFIX,renu.ac.uk,Global
 HOST-SUFFIX,renyurenquan.org,Global
 HOST-SUFFIX,renzhe.cloud,Global
 HOST-SUFFIX,repe21.com,Global
+HOST-SUFFIX,repl.co,Global
+HOST-SUFFIX,repl.it,Global
 HOST-SUFFIX,repo.new,Global
 HOST-SUFFIX,report-megafon.ru,Global
 HOST-SUFFIX,repositorynet.ac.uk,Global
@@ -28280,6 +28300,7 @@ HOST-SUFFIX,silicon-mobility.com,Global
 HOST-SUFFIX,siliconmobility.com,Global
 HOST-SUFFIX,silkbook.com,Global
 HOST-SUFFIX,silkengirl.com,Global
+HOST-SUFFIX,sillylittleguy.org,Global
 HOST-SUFFIX,silverchair-cdn.com,Global
 HOST-SUFFIX,silvergatebank.com,Global
 HOST-SUFFIX,silversluts.com,Global
@@ -29325,6 +29346,7 @@ HOST-SUFFIX,statically.io,Global
 HOST-SUFFIX,staticflickr.com,Global
 HOST-SUFFIX,staticmy.com,Global
 HOST-SUFFIX,statistics.ac.uk,Global
+HOST-SUFFIX,statsigapi.net,Global
 HOST-SUFFIX,statsmakemecry.com,Global
 HOST-SUFFIX,statstutor.ac.uk,Global
 HOST-SUFFIX,statueofdemocracy.org,Global

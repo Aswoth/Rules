@@ -1,24 +1,52 @@
 # NAME: TikTok
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-12-10 13:41:25
-# HOST: 8
+# UPDATED: 2026-12-27
+# HOST: 23
 # HOST-KEYWORD: 2
-# HOST-SUFFIX: 50
+# HOST-SUFFIX: 73
 # USER-AGENT: 1
-# TOTAL: 61
+# TOTAL: 99
+HOST,lf16-campaign.ttlstatic.com,TikTok
+HOST,lf16-csp.oecstatic.com,TikTok
 HOST,lf16-effectcdn.byteeffecttos-g.com,TikTok
 HOST,lf16-pkgcdn.pitaya-clientai.com,TikTok
+HOST,lf16-scmcdn.oecstatic.com,TikTok
+HOST,lf19-csp.oecstatic.com,TikTok
+HOST,lf19-pkgcdn.pitaya-clientai.com,TikTok
+HOST,lf19-scmcdn.oecstatic.com,TikTok
+HOST,musically-alternate.app.link,TikTok
+HOST,musically.app.link,TikTok
+HOST,p1-tt-ipv6.byteimg.com,TikTok
+HOST,p1-tt.byteimg.com,TikTok
 HOST,p16-tiktokcdn-com.akamaized.net,TikTok
+HOST,p26-tt.byteimg.com,TikTok
+HOST,p3-tt-ipv6.byteimg.com,TikTok
+HOST,p9-tt.byteimg.com,TikTok
 HOST,roovza-launches.appsflyersdk.com,TikTok
 HOST,roovza.inapps.appsflyersdk.com,TikTok
 HOST,roovza.launches.appsflyersdk.com,TikTok
 HOST,roovza.skadsdk.appsflyersdk.com,TikTok
 HOST,trae-api-sg.mchost.guru,TikTok
+HOST,zftksc.cdn-settings.appsflyersdk.com,TikTok
+HOST,zftksc.launches.appsflyersdk.com,TikTok
+HOST-SUFFIX,bytedance.com,TikTok
+HOST-SUFFIX,bytedance.net,TikTok
 HOST-SUFFIX,bytedapm.com,TikTok
+HOST-SUFFIX,bytefcdn-oversea.com,TikTok
+HOST-SUFFIX,bytefcdn-ttpeu.com,TikTok
 HOST-SUFFIX,bytegecko-i18n.com,TikTok
+HOST-SUFFIX,byteglb.com,TikTok
+HOST-SUFFIX,byteicdn.com,TikTok
+HOST-SUFFIX,byteigtm.com,TikTok
+HOST-SUFFIX,byteintl.com,TikTok
+HOST-SUFFIX,byteintl.net,TikTok
 HOST-SUFFIX,byteintlapi.com,TikTok
 HOST-SUFFIX,byteoversea.com,TikTok
+HOST-SUFFIX,byteoversea.net,TikTok
+HOST-SUFFIX,byteplus.com,TikTok
+HOST-SUFFIX,bytetcdn.com,TikTok
+HOST-SUFFIX,bytetree.com,TikTok
 HOST-SUFFIX,capcut.com,TikTok
 HOST-SUFFIX,capcutapi.com,TikTok
 HOST-SUFFIX,capcutapi.us,TikTok
@@ -27,11 +55,14 @@ HOST-SUFFIX,ibytedtos.com,TikTok
 HOST-SUFFIX,ibyteimg.com,TikTok
 HOST-SUFFIX,ipstatp.com,TikTok
 HOST-SUFFIX,isnssdk.com,TikTok
+HOST-SUFFIX,lf3-static.bytednsdoc.com,TikTok
 HOST-SUFFIX,marscode.com,TikTok
 HOST-SUFFIX,muscdn.com,TikTok
 HOST-SUFFIX,musical.ly,TikTok
 HOST-SUFFIX,sgpstatp.com,TikTok
+HOST-SUFFIX,sgsnssdk.com,TikTok
 HOST-SUFFIX,snssdk.com,TikTok
+HOST-SUFFIX,starling.zijieapi.com,TikTok
 HOST-SUFFIX,tik-tokapi.com,TikTok
 HOST-SUFFIX,tiktok-minis.com,TikTok
 HOST-SUFFIX,tiktok-row.net,TikTok
@@ -59,9 +90,16 @@ HOST-SUFFIX,tiktokv.us,TikTok
 HOST-SUFFIX,tiktokvapp.com,TikTok
 HOST-SUFFIX,tiktokw.eu,TikTok
 HOST-SUFFIX,tiktokw.us,TikTok
+HOST-SUFFIX,tlivecdn.com,TikTok
+HOST-SUFFIX,tlivepush.com,TikTok
 HOST-SUFFIX,trae.ai,TikTok
+HOST-SUFFIX,tron-sg.bytelemon.com,TikTok
+HOST-SUFFIX,ttadsmanager.com,TikTok
+HOST-SUFFIX,ttapis.com,TikTok
 HOST-SUFFIX,ttcdn-us.com,TikTok
+HOST-SUFFIX,ttdns2.com,TikTok
 HOST-SUFFIX,ttlivecdn.com,TikTok
+HOST-SUFFIX,ttoversea.net,TikTok
 HOST-SUFFIX,ttoverseaus.net,TikTok
 HOST-SUFFIX,ttwebview.com,TikTok
 HOST-SUFFIX,ttwstatic.com,TikTok

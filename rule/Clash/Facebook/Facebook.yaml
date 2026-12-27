@@ -1,12 +1,12 @@
 # NAME: Facebook
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-12-10 13:41:25
-# DOMAIN-SUFFIX: 548
+# UPDATED: 2026-12-27
+# DOMAIN-SUFFIX: 550
 # DOMAIN-KEYWORD: 2
 # IP-CIDR: 23
 # IP-ASN: 1
-# TOTAL: 574
+# TOTAL: 576
 payload:
   - DOMAIN-SUFFIX,aboutfacebook.com
   - DOMAIN-SUFFIX,accessfacebookfromschool.com
@@ -23,8 +23,10 @@ payload:
   - DOMAIN-SUFFIX,atdmt2.com
   - DOMAIN-SUFFIX,atlasdmt.com
   - DOMAIN-SUFFIX,atlasonepoint.com
+  - DOMAIN-SUFFIX,atmeta.com
   - DOMAIN-SUFFIX,atscaleconference.com
   - DOMAIN-SUFFIX,binoculus.com
+  - DOMAIN-SUFFIX,bloks.io
   - DOMAIN-SUFFIX,bookstagram.com
   - DOMAIN-SUFFIX,botorch.org
   - DOMAIN-SUFFIX,buck.build

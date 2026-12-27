@@ -1,12 +1,12 @@
 # NAME: Global
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-12-10 13:44:17
+# UPDATED: 2026-12-27
 # DOMAIN-KEYWORD: 36
 # IP-CIDR: 115
 # IP-CIDR6: 4
 # PROCESS-NAME: 1
-# TOTAL: 35357
+# TOTAL: 178
 payload:
   - DOMAIN-KEYWORD,1drv
   - DOMAIN-KEYWORD,1e100
@@ -164,3 +164,25 @@ payload:
   - IP-CIDR6,2001:b28:f23f::/48
   - IP-CIDR6,2a0a:f280::/32
   - PROCESS-NAME,LookupViewService
+  - DOMAIN,browser-intake-us5-datadoghq.com
+  - DOMAIN,cdn.growthbook.io
+  - DOMAIN,cdn.usefathom.com
+  - DOMAIN,cocacola.co.jp
+  - DOMAIN,engagements.appsflyer.com
+  - DOMAIN,http-intake.logs.us5.datadoghq.com
+  - DOMAIN-SUFFIX,api.revenuecat.com
+  - DOMAIN-SUFFIX,crunchbase.com
+  - DOMAIN-SUFFIX,docs.lotu.sh
+  - DOMAIN-SUFFIX,earendil.com
+  - DOMAIN-SUFFIX,gestalt.stream
+  - DOMAIN-SUFFIX,hark.com
+  - DOMAIN-SUFFIX,hey-momo.com
+  - DOMAIN-SUFFIX,interface.feedback
+  - DOMAIN-SUFFIX,livekit.cloud
+  - DOMAIN-SUFFIX,muthos.com
+  - DOMAIN-SUFFIX,nyctale.io
+  - DOMAIN-SUFFIX,potentially.com
+  - DOMAIN-SUFFIX,repl.co
+  - DOMAIN-SUFFIX,repl.it
+  - DOMAIN-SUFFIX,sillylittleguy.org
+  - DOMAIN-SUFFIX,statsigapi.net
