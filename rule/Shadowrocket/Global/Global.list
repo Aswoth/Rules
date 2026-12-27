@@ -1,12 +1,12 @@
 # NAME: Global
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-12-20 11:52:33
+# UPDATED: 2026-12-27
 # DOMAIN-KEYWORD: 36
-# DOMAIN-SUFFIX: 85
+# DOMAIN-SUFFIX: 122
 # IP-CIDR: 119
 # USER-AGENT: 46
-# TOTAL: 286
+# TOTAL: 323
 DOMAIN-KEYWORD,1drv
 DOMAIN-KEYWORD,1e100
 DOMAIN-KEYWORD,abema
@@ -211,13 +211,21 @@ IP-CIDR,91.108.0.0/16,no-resolve
 DOMAIN-SUFFIX,51papaya.com
 DOMAIN-SUFFIX,af.edu
 DOMAIN-SUFFIX,aicu.cc
+DOMAIN-SUFFIX,anntw.com
 DOMAIN-SUFFIX,api.together.xyz
+DOMAIN-SUFFIX,asiatimes.com
 DOMAIN-SUFFIX,authorizeddns.net
 DOMAIN-SUFFIX,authorizeddns.org
 DOMAIN-SUFFIX,authorizeddns.us
 DOMAIN-SUFFIX,bsky.chat
+DOMAIN-SUFFIX,bunshun.jp
 DOMAIN-SUFFIX,buygpt.pro
+DOMAIN-SUFFIX,cdns.com.tw
+DOMAIN-SUFFIX,chiangraitimes.com
+DOMAIN-SUFFIX,chibanippo.co.jp
+DOMAIN-SUFFIX,chugoku-np.co.jp
 DOMAIN-SUFFIX,cmoney.tw
+DOMAIN-SUFFIX,cnews.com.tw
 DOMAIN-SUFFIX,danmakus.com
 DOMAIN-SUFFIX,dappcdn.com
 DOMAIN-SUFFIX,ddns.info
@@ -225,9 +233,11 @@ DOMAIN-SUFFIX,ddns.me.uk
 DOMAIN-SUFFIX,ddns.mobi
 DOMAIN-SUFFIX,ddns.net
 DOMAIN-SUFFIX,ddns.us
+DOMAIN-SUFFIX,diamond.jp
 DOMAIN-SUFFIX,freeddns.com
 DOMAIN-SUFFIX,gamma.app
 DOMAIN-SUFFIX,githubmemory.com
+DOMAIN-SUFFIX,globalnewstv.com.tw
 DOMAIN-SUFFIX,gooddns.info
 DOMAIN-SUFFIX,google.com.ao
 DOMAIN-SUFFIX,google.com.bw
@@ -254,13 +264,21 @@ DOMAIN-SUFFIX,google.com.za
 DOMAIN-SUFFIX,google.com.zm
 DOMAIN-SUFFIX,google.com.zw
 DOMAIN-SUFFIX,greenbean.media
+DOMAIN-SUFFIX,gunosy.com
 DOMAIN-SUFFIX,hjholdings.jp
 DOMAIN-SUFFIX,hkcitycreation.com
 DOMAIN-SUFFIX,hkcourtnews.com
 DOMAIN-SUFFIX,hkfeature.com
+DOMAIN-SUFFIX,hokkaido-np.co.jp
 DOMAIN-SUFFIX,hysteria.network
+DOMAIN-SUFFIX,i-meihua.com
 DOMAIN-SUFFIX,itsacg.com
+DOMAIN-SUFFIX,j-cast.com
+DOMAIN-SUFFIX,jbpress.ismedia.jp
 DOMAIN-SUFFIX,jspm.io
+DOMAIN-SUFFIX,kanaloco.jp
+DOMAIN-SUFFIX,kobe-np.co.jp
+DOMAIN-SUFFIX,kyoto-np.co.jp
 DOMAIN-SUFFIX,lifesitenews.com
 DOMAIN-SUFFIX,master-insight.com
 DOMAIN-SUFFIX,mobilism.org
@@ -268,27 +286,46 @@ DOMAIN-SUFFIX,moneynet.com.tw
 DOMAIN-SUFFIX,moomoobull.com
 DOMAIN-SUFFIX,my-formosa.com.tw
 DOMAIN-SUFFIX,myddns.com
+DOMAIN-SUFFIX,news.livedoor.com
+DOMAIN-SUFFIX,news.ntv.co.jp
+DOMAIN-SUFFIX,newsdig.tbs.co.jp
+DOMAIN-SUFFIX,newspicks.com
 DOMAIN-SUFFIX,nhentai.com
+DOMAIN-SUFFIX,nifty.com
+DOMAIN-SUFFIX,nishinippon.co.jp
 DOMAIN-SUFFIX,nxtrace.org
+DOMAIN-SUFFIX,okinawatimes.co.jp
 DOMAIN-SUFFIX,openstreetmap.fr
+DOMAIN-SUFFIX,pinview.com.tw
+DOMAIN-SUFFIX,president.jp
 DOMAIN-SUFFIX,pulsehknews.com
 DOMAIN-SUFFIX,qgcmz.com
 DOMAIN-SUFFIX,redteago.com
 DOMAIN-SUFFIX,shanghainationalparty.com
 DOMAIN-SUFFIX,shuaiapi.com
+DOMAIN-SUFFIX,slownews.com
+DOMAIN-SUFFIX,smartnews.com
 DOMAIN-SUFFIX,soulogic.com
 DOMAIN-SUFFIX,spacedesk.net
 DOMAIN-SUFFIX,steamladder.com
+DOMAIN-SUFFIX,taiwantimes.com.tw
 DOMAIN-SUFFIX,taiwantoday.tw
+DOMAIN-SUFFIX,taronews.tw
+DOMAIN-SUFFIX,thaiexaminer.com
+DOMAIN-SUFFIX,thaipbsworld.com
+DOMAIN-SUFFIX,thaipublica.org
 DOMAIN-SUFFIX,thecollectivehk.com
 DOMAIN-SUFFIX,theonlinecitizen.com
 DOMAIN-SUFFIX,thestar.com
 DOMAIN-SUFFIX,thewitnesshk.com
 DOMAIN-SUFFIX,tokenplus.app
+DOMAIN-SUFFIX,tokyo-np.co.jp
+DOMAIN-SUFFIX,txbiz.tv-tokyo.co.jp
 DOMAIN-SUFFIX,ubddns.org
 DOMAIN-SUFFIX,unblock.cn.com
 DOMAIN-SUFFIX,unun.dev
 DOMAIN-SUFFIX,waifulabs.com
+DOMAIN-SUFFIX,welib.gl
 DOMAIN-SUFFIX,wiki.cnitter.com
 DOMAIN-SUFFIX,womany.net
 DOMAIN-SUFFIX,xn--tiq30f9x7a5ym3tz.com
