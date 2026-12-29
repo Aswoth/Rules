@@ -1,13 +1,13 @@
 # NAME: OpenAI
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-12-27
+# UPDATED: 2026-12-29
 # HOST: 61
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 348
+# HOST-SUFFIX: 352
 # IP-ASN: 1
 # IP-CIDR: 2
-# TOTAL: 413
+# TOTAL: 417
 HOST,ai.developer.meta.com,OpenAI
 HOST,ai.google,OpenAI
 HOST,aicode.clients.google.com,OpenAI
@@ -257,6 +257,7 @@ HOST-SUFFIX,kilo.ai,OpenAI
 HOST-SUFFIX,kilo.codes,OpenAI
 HOST-SUFFIX,kimi.ai,OpenAI
 HOST-SUFFIX,kiro.dev,OpenAI
+HOST-SUFFIX,kling.ai,OpenAI
 HOST-SUFFIX,krea.ai,OpenAI
 HOST-SUFFIX,kvantora.ai,OpenAI
 HOST-SUFFIX,labs.google,OpenAI
@@ -350,6 +351,7 @@ HOST-SUFFIX,producer.ai,OpenAI
 HOST-SUFFIX,q.eu-central-1.amazonaws.com,OpenAI
 HOST-SUFFIX,q.us-east-1.amazonaws.com,OpenAI
 HOST-SUFFIX,qoder.com,OpenAI
+HOST-SUFFIX,qwen.com,OpenAI
 HOST-SUFFIX,rask.ai,OpenAI
 HOST-SUFFIX,recraft.ai,OpenAI
 HOST-SUFFIX,reka.ai,OpenAI
@@ -385,6 +387,7 @@ HOST-SUFFIX,suno.com,OpenAI
 HOST-SUFFIX,superagent.com,OpenAI
 HOST-SUFFIX,synthesia.io,OpenAI
 HOST-SUFFIX,syntx.ai,OpenAI
+HOST-SUFFIX,tabbit.ai,OpenAI
 HOST-SUFFIX,tabnine.com,OpenAI
 HOST-SUFFIX,talkai.info,OpenAI
 HOST-SUFFIX,tapnow.ai,OpenAI
@@ -403,6 +406,7 @@ HOST-SUFFIX,typesafe.ai,OpenAI
 HOST-SUFFIX,udio.com,OpenAI
 HOST-SUFFIX,undetectable.ai,OpenAI
 HOST-SUFFIX,v0.app,OpenAI
+HOST-SUFFIX,v0.com,OpenAI
 HOST-SUFFIX,v0.dev,OpenAI
 HOST-SUFFIX,vibes.ai,OpenAI
 HOST-SUFFIX,viewbase.com,OpenAI

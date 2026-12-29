@@ -1,13 +1,13 @@
 # NAME: Global
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-12-27
+# UPDATED: 2026-12-29
 # DOMAIN-KEYWORD: 36
-# DOMAIN-SUFFIX: 138
+# DOMAIN-SUFFIX: 182
 # IP-CIDR: 115
 # IP-CIDR6: 4
 # USER-AGENT: 46
-# TOTAL: 345
+# TOTAL: 389
 DOMAIN-KEYWORD,1drv
 DOMAIN-KEYWORD,1e100
 DOMAIN-KEYWORD,abema
@@ -212,13 +212,18 @@ IP-CIDR6,2a0a:f280::/32,no-resolve
 DOMAIN-SUFFIX,51papaya.com
 DOMAIN-SUFFIX,af.edu
 DOMAIN-SUFFIX,aicu.cc
+DOMAIN-SUFFIX,alfabank.sale
 DOMAIN-SUFFIX,anntw.com
 DOMAIN-SUFFIX,api.revenuecat.com
 DOMAIN-SUFFIX,api.together.xyz
+DOMAIN-SUFFIX,arcane.com
 DOMAIN-SUFFIX,asiatimes.com
 DOMAIN-SUFFIX,authorizeddns.net
 DOMAIN-SUFFIX,authorizeddns.org
 DOMAIN-SUFFIX,authorizeddns.us
+DOMAIN-SUFFIX,bandletale.com
+DOMAIN-SUFFIX,beastgames.com
+DOMAIN-SUFFIX,beastphilanthropy.org
 DOMAIN-SUFFIX,bsky.chat
 DOMAIN-SUFFIX,bunshun.jp
 DOMAIN-SUFFIX,buygpt.pro
@@ -228,6 +233,7 @@ DOMAIN-SUFFIX,chibanippo.co.jp
 DOMAIN-SUFFIX,chugoku-np.co.jp
 DOMAIN-SUFFIX,cmoney.tw
 DOMAIN-SUFFIX,cnews.com.tw
+DOMAIN-SUFFIX,competetft.com
 DOMAIN-SUFFIX,crunchbase.com
 DOMAIN-SUFFIX,danmakus.com
 DOMAIN-SUFFIX,dappcdn.com
@@ -236,9 +242,12 @@ DOMAIN-SUFFIX,ddns.me.uk
 DOMAIN-SUFFIX,ddns.mobi
 DOMAIN-SUFFIX,ddns.net
 DOMAIN-SUFFIX,ddns.us
+DOMAIN-SUFFIX,delta-dubbing.online
 DOMAIN-SUFFIX,diamond.jp
 DOMAIN-SUFFIX,docs.lotu.sh
 DOMAIN-SUFFIX,earendil.com
+DOMAIN-SUFFIX,emea-competitiveops.com
+DOMAIN-SUFFIX,feastables.com
 DOMAIN-SUFFIX,freeddns.com
 DOMAIN-SUFFIX,gamma.app
 DOMAIN-SUFFIX,gestalt.stream
@@ -269,9 +278,12 @@ DOMAIN-SUFFIX,google.com.vi
 DOMAIN-SUFFIX,google.com.za
 DOMAIN-SUFFIX,google.com.zm
 DOMAIN-SUFFIX,google.com.zw
+DOMAIN-SUFFIX,goq.co.jp
+DOMAIN-SUFFIX,goqsystem.com
 DOMAIN-SUFFIX,greenbean.media
 DOMAIN-SUFFIX,gunosy.com
 DOMAIN-SUFFIX,hark.com
+DOMAIN-SUFFIX,hextechmayhem.com
 DOMAIN-SUFFIX,hey-momo.com
 DOMAIN-SUFFIX,hjholdings.jp
 DOMAIN-SUFFIX,hkcitycreation.com
@@ -290,10 +302,14 @@ DOMAIN-SUFFIX,kobe-np.co.jp
 DOMAIN-SUFFIX,kyoto-np.co.jp
 DOMAIN-SUFFIX,lifesitenews.com
 DOMAIN-SUFFIX,livekit.cloud
+DOMAIN-SUFFIX,lunchly.com
 DOMAIN-SUFFIX,master-insight.com
 DOMAIN-SUFFIX,mobilism.org
 DOMAIN-SUFFIX,moneynet.com.tw
 DOMAIN-SUFFIX,moomoobull.com
+DOMAIN-SUFFIX,mrbeast.store
+DOMAIN-SUFFIX,mrbeastburger.com
+DOMAIN-SUFFIX,mrbeastjobs.com
 DOMAIN-SUFFIX,muthos.com
 DOMAIN-SUFFIX,my-formosa.com.tw
 DOMAIN-SUFFIX,myddns.com
@@ -309,6 +325,8 @@ DOMAIN-SUFFIX,nyctale.io
 DOMAIN-SUFFIX,okinawatimes.co.jp
 DOMAIN-SUFFIX,openstreetmap.fr
 DOMAIN-SUFFIX,pinview.com.tw
+DOMAIN-SUFFIX,playriftbound.com
+DOMAIN-SUFFIX,playruneterra.com
 DOMAIN-SUFFIX,potentially.com
 DOMAIN-SUFFIX,president.jp
 DOMAIN-SUFFIX,pulsehknews.com
@@ -316,34 +334,60 @@ DOMAIN-SUFFIX,qgcmz.com
 DOMAIN-SUFFIX,redteago.com
 DOMAIN-SUFFIX,repl.co
 DOMAIN-SUFFIX,repl.it
+DOMAIN-SUFFIX,rgmerch.io
+DOMAIN-SUFFIX,riot-store.co.kr
+DOMAIN-SUFFIX,riotcdn.com
+DOMAIN-SUFFIX,riotesports.com
+DOMAIN-SUFFIX,riotesportsdata.com
+DOMAIN-SUFFIX,riotgames.io
+DOMAIN-SUFFIX,riotsports.com
+DOMAIN-SUFFIX,shadcn.com
 DOMAIN-SUFFIX,shanghainationalparty.com
 DOMAIN-SUFFIX,shuaiapi.com
 DOMAIN-SUFFIX,sillylittleguy.org
 DOMAIN-SUFFIX,slownews.com
 DOMAIN-SUFFIX,smartnews.com
+DOMAIN-SUFFIX,songofnunu.com
 DOMAIN-SUFFIX,soulogic.com
 DOMAIN-SUFFIX,spacedesk.net
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,steamladder.com
+DOMAIN-SUFFIX,t-static-wv.ru
 DOMAIN-SUFFIX,taiwantimes.com.tw
 DOMAIN-SUFFIX,taiwantoday.tw
 DOMAIN-SUFFIX,taronews.tw
+DOMAIN-SUFFIX,tb.ru
+DOMAIN-SUFFIX,teamfighttactics.com
+DOMAIN-SUFFIX,tellstones.com
 DOMAIN-SUFFIX,thaiexaminer.com
 DOMAIN-SUFFIX,thaipbsworld.com
 DOMAIN-SUFFIX,thaipublica.org
 DOMAIN-SUFFIX,thecollectivehk.com
+DOMAIN-SUFFIX,themageseeker.com
+DOMAIN-SUFFIX,themostdangerousgames.com
 DOMAIN-SUFFIX,theonlinecitizen.com
 DOMAIN-SUFFIX,thestar.com
 DOMAIN-SUFFIX,thewitnesshk.com
+DOMAIN-SUFFIX,timeweb.org
 DOMAIN-SUFFIX,tokenplus.app
 DOMAIN-SUFFIX,tokyo-np.co.jp
+DOMAIN-SUFFIX,turborepo.dev
+DOMAIN-SUFFIX,tw1.ru
+DOMAIN-SUFFIX,tw1.su
+DOMAIN-SUFFIX,twc1.net
 DOMAIN-SUFFIX,txbiz.tv-tokyo.co.jp
 DOMAIN-SUFFIX,ubddns.org
 DOMAIN-SUFFIX,unblock.cn.com
 DOMAIN-SUFFIX,unun.dev
+DOMAIN-SUFFIX,v2ex.pro
+DOMAIN-SUFFIX,valorantesports.com
+DOMAIN-SUFFIX,vercel-storage.com
+DOMAIN-SUFFIX,volna.top
 DOMAIN-SUFFIX,waifulabs.com
+DOMAIN-SUFFIX,webtm.ru
 DOMAIN-SUFFIX,welib.gl
 DOMAIN-SUFFIX,wiki.cnitter.com
+DOMAIN-SUFFIX,wildriftesports.com
 DOMAIN-SUFFIX,womany.net
 DOMAIN-SUFFIX,xn--tiq30f9x7a5ym3tz.com
 DOMAIN-SUFFIX,youversionapi.com

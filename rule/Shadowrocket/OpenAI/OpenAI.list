@@ -1,13 +1,13 @@
 # NAME: OpenAI
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-12-27
+# UPDATED: 2026-12-29
 # DOMAIN: 61
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 348
+# DOMAIN-SUFFIX: 352
 # IP-ASN: 1
 # IP-CIDR: 2
-# TOTAL: 413
+# TOTAL: 417
 DOMAIN,ai.developer.meta.com
 DOMAIN,ai.google
 DOMAIN,aicode.clients.google.com
@@ -257,6 +257,7 @@ DOMAIN-SUFFIX,kilo.ai
 DOMAIN-SUFFIX,kilo.codes
 DOMAIN-SUFFIX,kimi.ai
 DOMAIN-SUFFIX,kiro.dev
+DOMAIN-SUFFIX,kling.ai
 DOMAIN-SUFFIX,krea.ai
 DOMAIN-SUFFIX,kvantora.ai
 DOMAIN-SUFFIX,labs.google
@@ -350,6 +351,7 @@ DOMAIN-SUFFIX,producer.ai
 DOMAIN-SUFFIX,q.eu-central-1.amazonaws.com
 DOMAIN-SUFFIX,q.us-east-1.amazonaws.com
 DOMAIN-SUFFIX,qoder.com
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,rask.ai
 DOMAIN-SUFFIX,recraft.ai
 DOMAIN-SUFFIX,reka.ai
@@ -385,6 +387,7 @@ DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,superagent.com
 DOMAIN-SUFFIX,synthesia.io
 DOMAIN-SUFFIX,syntx.ai
+DOMAIN-SUFFIX,tabbit.ai
 DOMAIN-SUFFIX,tabnine.com
 DOMAIN-SUFFIX,talkai.info
 DOMAIN-SUFFIX,tapnow.ai
@@ -403,6 +406,7 @@ DOMAIN-SUFFIX,typesafe.ai
 DOMAIN-SUFFIX,udio.com
 DOMAIN-SUFFIX,undetectable.ai
 DOMAIN-SUFFIX,v0.app
+DOMAIN-SUFFIX,v0.com
 DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,viewbase.com
