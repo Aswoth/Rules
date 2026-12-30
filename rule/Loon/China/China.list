@@ -1,16 +1,19 @@
 # NAME: China
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-06-22 02:36:19
+# UPDATED: 2026-12-30
 # DOMAIN: 17
 # DOMAIN-KEYWORD: 9
-# DOMAIN-SUFFIX: 3674
+# DOMAIN-SUFFIX: 3677
 # IP-CIDR: 17
 # IP-CIDR6: 4
 # USER-AGENT: 31
-# TOTAL: 3752
+# TOTAL: 3755
 DOMAIN-SUFFIX,cn
+DOMAIN-SUFFIX,doubao.link
 DOMAIN-SUFFIX,ms
+DOMAIN-SUFFIX,qianwenaiapi.com
+DOMAIN-SUFFIX,tencentcloudmaas.com
 DOMAIN-KEYWORD,.tmall.com
 DOMAIN-KEYWORD,alicdn
 DOMAIN-KEYWORD,alipay

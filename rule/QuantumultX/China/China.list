@@ -1,15 +1,15 @@
 # NAME: China
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-06-22 02:36:19
+# UPDATED: 2026-12-30
 # HOST: 17
 # HOST-KEYWORD: 9
-# HOST-SUFFIX: 3674
+# HOST-SUFFIX: 3677
 # HOST-WILDCARD: 1
 # IP-CIDR: 17
 # IP6-CIDR: 4
 # USER-AGENT: 31
-# TOTAL: 3753
+# TOTAL: 3756
 HOST,analytics.strava.com,China
 HOST,blzddist1-a.akamaihd.net,China
 HOST,cdn.angruo.com,China
@@ -1196,6 +1196,7 @@ HOST-SUFFIX,doticloud.com,China
 HOST-SUFFIX,douban.com,China
 HOST-SUFFIX,douban.fm,China
 HOST-SUFFIX,doubanio.com,China
+HOST-SUFFIX,doubao.link,China
 HOST-SUFFIX,douxie.com,China
 HOST-SUFFIX,douyin.com,China
 HOST-SUFFIX,douyincdn.com,China
@@ -2636,6 +2637,7 @@ HOST-SUFFIX,qhupdate.com,China
 HOST-SUFFIX,qiangbus.com,China
 HOST-SUFFIX,qianjia.com,China
 HOST-SUFFIX,qianlima.com,China
+HOST-SUFFIX,qianwenaiapi.com,China
 HOST-SUFFIX,qianxun.com,China
 HOST-SUFFIX,qianzhan.com,China
 HOST-SUFFIX,qiaobutang.com,China
@@ -3010,6 +3012,7 @@ HOST-SUFFIX,tencentcloud-aiot.com,China
 HOST-SUFFIX,tencentcloudapi.com,China
 HOST-SUFFIX,tencentcloudclub.com,China
 HOST-SUFFIX,tencentcloudcr.com,China
+HOST-SUFFIX,tencentcloudmaas.com,China
 HOST-SUFFIX,tencentcloudmarket.com,China
 HOST-SUFFIX,tencentcloudns.com,China
 HOST-SUFFIX,tencentcloudsec.com,China
