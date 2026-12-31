@@ -1,14 +1,14 @@
 # NAME: Global
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-12-29
+# UPDATED: 2026-12-31
 # DOMAIN: 135
 # DOMAIN-KEYWORD: 36
-# DOMAIN-SUFFIX: 35173
+# DOMAIN-SUFFIX: 35176
 # IP-CIDR: 115
 # IP-CIDR6: 4
 # PROCESS-NAME: 1
-# TOTAL: 35464
+# TOTAL: 35467
 DOMAIN,1password.drift.click
 DOMAIN,adobeereg.com
 DOMAIN,agb9r0ad.qllfkl.com
@@ -4881,6 +4881,7 @@ DOMAIN-SUFFIX,blurams.com
 DOMAIN-SUFFIX,blws.ac.uk
 DOMAIN-SUFFIX,blylq.buzz
 DOMAIN-SUFFIX,blz-contentstack.com
+DOMAIN-SUFFIX,blzstatic.com
 DOMAIN-SUFFIX,bm-bank.ru
 DOMAIN-SUFFIX,bm14.ac.uk
 DOMAIN-SUFFIX,bmac.ac.uk
@@ -25117,6 +25118,7 @@ DOMAIN-SUFFIX,prostores.com
 DOMAIN-SUFFIX,prostudiobeatscybersale.com
 DOMAIN-SUFFIX,proteus.ac.uk
 DOMAIN-SUFFIX,prothots.com
+DOMAIN-SUFFIX,protobuf.dev
 DOMAIN-SUFFIX,proton.me
 DOMAIN-SUFFIX,protondb.com
 DOMAIN-SUFFIX,protonmail.ch
@@ -26919,6 +26921,7 @@ DOMAIN-SUFFIX,screenwisetrendspanel.com
 DOMAIN-SUFFIX,screw-my-wife.com
 DOMAIN-SUFFIX,scri.ac.uk
 DOMAIN-SUFFIX,scribd.com
+DOMAIN-SUFFIX,scriptcat.org
 DOMAIN-SUFFIX,scripts-for-ucoz.ru
 DOMAIN-SUFFIX,scriptspot.com
 DOMAIN-SUFFIX,scrolla.ac.uk
