@@ -1,13 +1,13 @@
 # NAME: China
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-12-30
+# UPDATED: 2027-01-02
 # DOMAIN: 17
 # DOMAIN-KEYWORD: 9
-# DOMAIN-SUFFIX: 3677
+# DOMAIN-SUFFIX: 3687
 # IP-CIDR: 17
 # IP-CIDR6: 4
-# TOTAL: 3724
+# TOTAL: 3734
 DOMAIN,analytics.strava.com
 DOMAIN,blzddist1-a.akamaihd.net
 DOMAIN,cdn.angruo.com
@@ -670,6 +670,7 @@ DOMAIN-SUFFIX,capitalonline.net
 DOMAIN-SUFFIX,cardbaobao.com
 DOMAIN-SUFFIX,carnoc.com
 DOMAIN-SUFFIX,cas.org
+DOMAIN-SUFFIX,catarc.tech
 DOMAIN-SUFFIX,ccb.com
 DOMAIN-SUFFIX,ccbcos.com
 DOMAIN-SUFFIX,ccbfund.com
@@ -1565,6 +1566,7 @@ DOMAIN-SUFFIX,heytapcs.com
 DOMAIN-SUFFIX,heytapdownload.com
 DOMAIN-SUFFIX,heytapimage.com
 DOMAIN-SUFFIX,heytapmobi.com
+DOMAIN-SUFFIX,heytapvideomode.com
 DOMAIN-SUFFIX,heytea-co.com
 DOMAIN-SUFFIX,heytea.com
 DOMAIN-SUFFIX,hftfund.com
@@ -1750,6 +1752,7 @@ DOMAIN-SUFFIX,ifanrx.com
 DOMAIN-SUFFIX,ifeng.com
 DOMAIN-SUFFIX,ifengimg.com
 DOMAIN-SUFFIX,ifengweekly.com
+DOMAIN-SUFFIX,iflypix.com
 DOMAIN-SUFFIX,iflytek.com
 DOMAIN-SUFFIX,igamecj.com
 DOMAIN-SUFFIX,igao7.com
@@ -2036,6 +2039,8 @@ DOMAIN-SUFFIX,kf5.com
 DOMAIN-SUFFIX,kgimg.com
 DOMAIN-SUFFIX,kimiss.com
 DOMAIN-SUFFIX,kingdee.com
+DOMAIN-SUFFIX,kingdeect.com
+DOMAIN-SUFFIX,kingdeepay.com
 DOMAIN-SUFFIX,kingsoft.com
 DOMAIN-SUFFIX,kiyuu.club
 DOMAIN-SUFFIX,kkmh.com
@@ -2887,6 +2892,7 @@ DOMAIN-SUFFIX,springer.com
 DOMAIN-SUFFIX,springerlink.com
 DOMAIN-SUFFIX,springsunday.net
 DOMAIN-SUFFIX,springtour.com
+DOMAIN-SUFFIX,spsspro.com
 DOMAIN-SUFFIX,sq.cc
 DOMAIN-SUFFIX,sqqnh.org
 DOMAIN-SUFFIX,sseinfo.com
@@ -3402,6 +3408,7 @@ DOMAIN-SUFFIX,xiami.fm
 DOMAIN-SUFFIX,xiami.net
 DOMAIN-SUFFIX,xianfae.com
 DOMAIN-SUFFIX,xianjiqun.com
+DOMAIN-SUFFIX,xianyu.com
 DOMAIN-SUFFIX,xiaobaixitong.com
 DOMAIN-SUFFIX,xiaodutv.com
 DOMAIN-SUFFIX,xiaoe-tech.com
@@ -3418,6 +3425,7 @@ DOMAIN-SUFFIX,xiaomicp.com
 DOMAIN-SUFFIX,xiaomiflash.com
 DOMAIN-SUFFIX,xiaomingtaiji.com
 DOMAIN-SUFFIX,xiaomiyoupin.com
+DOMAIN-SUFFIX,xiaopeng.link
 DOMAIN-SUFFIX,xiaoxiongxitong.com
 DOMAIN-SUFFIX,xiaoyuankousuan.com
 DOMAIN-SUFFIX,xiaoyuxitong.com
@@ -3464,6 +3472,7 @@ DOMAIN-SUFFIX,xuexi365.net
 DOMAIN-SUFFIX,xuexicha.com
 DOMAIN-SUFFIX,xueyuanjun.com
 DOMAIN-SUFFIX,xundupdf.com
+DOMAIN-SUFFIX,xunfeihealthcare.com
 DOMAIN-SUFFIX,xunfeixxj.com
 DOMAIN-SUFFIX,xunlei.com
 DOMAIN-SUFFIX,xunyou.com
@@ -3539,6 +3548,7 @@ DOMAIN-SUFFIX,ynet.com
 DOMAIN-SUFFIX,ynhr.com
 DOMAIN-SUFFIX,yo9.com
 DOMAIN-SUFFIX,yocajr.com
+DOMAIN-SUFFIX,yonsuite.com
 DOMAIN-SUFFIX,youba.com
 DOMAIN-SUFFIX,youboy.com
 DOMAIN-SUFFIX,youdao.com

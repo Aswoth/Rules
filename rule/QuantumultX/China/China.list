@@ -1,15 +1,15 @@
 # NAME: China
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-12-30
+# UPDATED: 2027-01-02
 # HOST: 17
 # HOST-KEYWORD: 9
-# HOST-SUFFIX: 3677
+# HOST-SUFFIX: 3687
 # HOST-WILDCARD: 1
 # IP-CIDR: 17
 # IP6-CIDR: 4
 # USER-AGENT: 31
-# TOTAL: 3756
+# TOTAL: 3766
 HOST,analytics.strava.com,China
 HOST,blzddist1-a.akamaihd.net,China
 HOST,cdn.angruo.com,China
@@ -672,6 +672,7 @@ HOST-SUFFIX,capitalonline.net,China
 HOST-SUFFIX,cardbaobao.com,China
 HOST-SUFFIX,carnoc.com,China
 HOST-SUFFIX,cas.org,China
+HOST-SUFFIX,catarc.tech,China
 HOST-SUFFIX,ccb.com,China
 HOST-SUFFIX,ccbcos.com,China
 HOST-SUFFIX,ccbfund.com,China
@@ -1567,6 +1568,7 @@ HOST-SUFFIX,heytapcs.com,China
 HOST-SUFFIX,heytapdownload.com,China
 HOST-SUFFIX,heytapimage.com,China
 HOST-SUFFIX,heytapmobi.com,China
+HOST-SUFFIX,heytapvideomode.com,China
 HOST-SUFFIX,heytea-co.com,China
 HOST-SUFFIX,heytea.com,China
 HOST-SUFFIX,hftfund.com,China
@@ -1752,6 +1754,7 @@ HOST-SUFFIX,ifanrx.com,China
 HOST-SUFFIX,ifeng.com,China
 HOST-SUFFIX,ifengimg.com,China
 HOST-SUFFIX,ifengweekly.com,China
+HOST-SUFFIX,iflypix.com,China
 HOST-SUFFIX,iflytek.com,China
 HOST-SUFFIX,igamecj.com,China
 HOST-SUFFIX,igao7.com,China
@@ -2038,6 +2041,8 @@ HOST-SUFFIX,kf5.com,China
 HOST-SUFFIX,kgimg.com,China
 HOST-SUFFIX,kimiss.com,China
 HOST-SUFFIX,kingdee.com,China
+HOST-SUFFIX,kingdeect.com,China
+HOST-SUFFIX,kingdeepay.com,China
 HOST-SUFFIX,kingsoft.com,China
 HOST-SUFFIX,kiyuu.club,China
 HOST-SUFFIX,kkmh.com,China
@@ -2889,6 +2894,7 @@ HOST-SUFFIX,springer.com,China
 HOST-SUFFIX,springerlink.com,China
 HOST-SUFFIX,springsunday.net,China
 HOST-SUFFIX,springtour.com,China
+HOST-SUFFIX,spsspro.com,China
 HOST-SUFFIX,sq.cc,China
 HOST-SUFFIX,sqqnh.org,China
 HOST-SUFFIX,sseinfo.com,China
@@ -3404,6 +3410,7 @@ HOST-SUFFIX,xiami.fm,China
 HOST-SUFFIX,xiami.net,China
 HOST-SUFFIX,xianfae.com,China
 HOST-SUFFIX,xianjiqun.com,China
+HOST-SUFFIX,xianyu.com,China
 HOST-SUFFIX,xiaobaixitong.com,China
 HOST-SUFFIX,xiaodutv.com,China
 HOST-SUFFIX,xiaoe-tech.com,China
@@ -3420,6 +3427,7 @@ HOST-SUFFIX,xiaomicp.com,China
 HOST-SUFFIX,xiaomiflash.com,China
 HOST-SUFFIX,xiaomingtaiji.com,China
 HOST-SUFFIX,xiaomiyoupin.com,China
+HOST-SUFFIX,xiaopeng.link,China
 HOST-SUFFIX,xiaoxiongxitong.com,China
 HOST-SUFFIX,xiaoyuankousuan.com,China
 HOST-SUFFIX,xiaoyuxitong.com,China
@@ -3466,6 +3474,7 @@ HOST-SUFFIX,xuexi365.net,China
 HOST-SUFFIX,xuexicha.com,China
 HOST-SUFFIX,xueyuanjun.com,China
 HOST-SUFFIX,xundupdf.com,China
+HOST-SUFFIX,xunfeihealthcare.com,China
 HOST-SUFFIX,xunfeixxj.com,China
 HOST-SUFFIX,xunlei.com,China
 HOST-SUFFIX,xunyou.com,China
@@ -3541,6 +3550,7 @@ HOST-SUFFIX,ynet.com,China
 HOST-SUFFIX,ynhr.com,China
 HOST-SUFFIX,yo9.com,China
 HOST-SUFFIX,yocajr.com,China
+HOST-SUFFIX,yonsuite.com,China
 HOST-SUFFIX,youba.com,China
 HOST-SUFFIX,youboy.com,China
 HOST-SUFFIX,youdao.com,China
